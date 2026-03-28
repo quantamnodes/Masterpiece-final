@@ -1,0 +1,64 @@
+MASTER PROTOCOL OVERRIDE: CRUD_INTEGRITY_MATRIX_V20
+
+The Dashboard 'Update Listing' function is failing to commit changes to the local core. This is a critical state-management failure. Execute the following logic modules to ensure 100% data persistence and UI reactivity.
+
+MODULE 1: THE REVENUE & CATEGORY SYNC
+
+The Bug: The 'Category' dropdown in the modal shows 'Loading categories...'.
+
+The Fix: Ensure the UpdateListing modal is pulling the category list directly from localStorage.getItem('axiom_categories') or your products.json seed.
+
+Logic: If the category list is empty, default it to a standard list: ['GPUs', 'CPUs', 'Motherboards', 'Memory', 'Storage', 'PSUs'].
+
+MODULE 2: THE IMMUTABLE UPDATE PROTOCOL (The Fix)
+
+The Problem: Changes aren't sticking because the state isn't being set correctly.
+
+The Action: Completely rewrite the handleProductSubmit (or saveProduct) function.
+
+The Logic:
+
+Intercept the form submission: e.preventDefault().
+
+Create a new object from the form fields.
+
+The State Swap: Use the .map() method to create a NEW array.
+
+const updatedProducts = products.map(p => p.id === editedProduct.id ? editedProduct : p);
+
+Persistence: Immediately commit the new array to localStorage.setItem('axiom_inventory', JSON.stringify(updatedProducts)).
+
+UI Update: Set the React state: setProducts(updatedProducts);.
+
+Close Modal: Set the active product to null.
+
+MODULE 3: SMART FIELD AUTOMATION
+
+SKU/Slug Lock: If the user changes the Product Name, automatically generate a new URL Slug (lowercase-with-dashes) and SKU (AXM-NAME-RANDOM) in real-time within the modal.
+
+Validation: Highlight the 'Base Price' field in Red if the input is not a valid number.
+
+10 DASHBOARD 'INTELLIGENCE' SPICES (V20):
+
+Visual Confirmation: On a successful save, trigger a green UI Toast: [!] UPLINK SUCCESSFUL: [PRODUCT_NAME] RE-INDEXED.
+
+Stock Heat-Badge: In the table, if Stock is 0, the 'OUT OF STOCK' badge must pulse red.
+
+Live Value Tracker: The 'TOTAL PRODUCTS' and 'INVENTORY VALUE' cards at the top of the Dashboard must update instantly when a product price or quantity is changed.
+
+Quick-Edit Price: Instead of opening the full modal just to change a price, allow the user to click the price in the table to turn it into an input field (Inline Editing).
+
+Audit Log: Create localStorage.getItem('axiom_audit_log'). Every time a product is edited, log it: [Timestamp] - Operator [Name] modified [Product].
+
+Undo Protocol: For 5 seconds after an update, show an 'UNDO' button in the toast notification to revert to the previous localStorage state.
+
+Image URL Validator: If the 'Product Image' URL is broken, display a 'DEFAULT_HARDWARE.PNG' placeholder automatically.
+
+Bulk Purge: Allow the user to select multiple products via checkboxes and delete them all at once.
+
+Category Breakdown Tooltip: Hovering over the '8 products' text in the header should show a small breakdown (e.g., 2 GPUs, 2 CPUs...).
+
+Form Reset Failsafe: Ensure that when the 'New Listing' button is clicked, the form is completely cleared and doesn't show the data from the last edited product.
+
+MISTAKE PREVENTION GUARDRAIL:
+Do NOT use fetch() or axios. Every data change MUST be routed through the .map() state logic and localStorage. Execute this CRUD fix now.

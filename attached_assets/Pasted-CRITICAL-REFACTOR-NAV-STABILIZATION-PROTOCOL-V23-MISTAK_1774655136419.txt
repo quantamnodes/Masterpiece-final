@@ -1,0 +1,59 @@
+CRITICAL REFACTOR: NAV_STABILIZATION_PROTOCOL_V23
+
+MISTAKE CORRECTION: The current Navbar is vertically unstable (shrinking/growing) and contains a 'ghost' background layer. We are stripping it down to a single, fixed-height, high-performance layer. Execute this now. PROHIBIT all fetch/Node.js calls.
+
+MODULE 1: THE GHOST PURGE (Zero-Layer Reset)
+
+Search for all parent elements of the Nav (e.g., header, div.header-wrap).
+
+Action: Apply background: transparent !important; box-shadow: none !important; border: none !important; to EVERY parent.
+
+The ONLY element allowed to have a background color is the innermost nav container.
+
+MODULE 2: STABILIZED DIMENSIONS (No more shrinking)
+
+Height Lock: Fix the Navbar height to a strict value (e.g., h-20 or 80px).
+
+Action: Remove all isScrolled ? 'py-2' : 'py-4' logic. The height must remain IDENTICAL at the top and during scroll.
+
+Position: Apply position: fixed !important; top: 0; left: 0; width: 100%; z-index: 9999;.
+
+MODULE 3: ATMOSPHERIC TRANSPARENCY (60% to 20%)
+
+Logic: Use a Scroll Observer. Calculate 10% of the total page height.
+
+State 1 (Top / <10% scroll): Background must be 60% Transparent -> rgba(10, 10, 10, 0.4).
+
+State 2 (Scrolled / >10% scroll): Background must be 20% Transparent -> rgba(10, 10, 10, 0.8).
+
+Blur: Apply backdrop-filter: blur(12px); to both states.
+
+MODULE 4: CONTENT SPACER
+
+Because the Nav is now fixed, the page content will slide underneath it.
+
+Action: Add a div or padding-top to your main content wrapper exactly equal to the Nav height (e.g., pt-20) so the top of the page isn't cut off.
+
+10 TACTICAL FINISHING SPICES (V23):
+
+Transition Creaminess: Apply transition: background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1);.
+
+Theme-Sync Border: Add a 1px bottom border that is transparent at the top and becomes rgba(theme-color, 0.3) when scrolled.
+
+Logo Stability: Ensure the logo does NOT scale. It must stay perfectly still.
+
+Shadow Pulse: Add a subtle box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5); only when the scrolled state (20% transparency) is active.
+
+Nav Link Contrast: Use text-white at the top and text-slate-300 when scrolled for a professional 'dimmed' look.
+
+Z-Index Lock: Force z-index: 9999 to ensure no product cards or 'Recommended' sections ever float over the menu.
+
+Click-Through Prevention: Ensure the Navbar has pointer-events: auto so all buttons remain clickable.
+
+Scroll Progress Line: Add a 1px tall line at the bottom of the Nav that fills from 0% to 100% as the user scrolls.
+
+Mobile Guard: On mobile, force the background to be rgba(10, 10, 10, 0.9) immediately to ensure readability.
+
+Hardware Acceleration: Apply transform: translateZ(0); to the Nav to prevent any flicker during the transparency shift.
+
+GUARDRAIL: If the Nav changes size or height when scrolling, you have failed. If you see a second background layer, you have failed. Execute this stabilization now.

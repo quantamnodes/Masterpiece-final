@@ -1,0 +1,56 @@
+MASTER PROTOCOL OVERRIDE: ROUTING_AND_HEADER_SYNC_V17
+
+The UI is currently suffering from 'Layout Collision' in the header and 'Navigation Paralysis' inside product detail pages. You are strictly PROHIBITED from using Node.js or any backend fetch calls. Execute the following modules with 100% precision.
+
+MODULE 1: THE TACTICAL HEADER SEPARATION (Fixes 'Mixed Badly')
+
+The Problem: The Breadcrumbs (Hardware > GPUs > ...) are overlapping with the main Navbar.
+
+The Fix: Move the Breadcrumbs bar completely below the main Navbar.
+
+Styling: Give the Breadcrumbs bar its own distinct, thin container with a subtle bottom border (1px solid rgba(255,255,255,0.1)).
+
+Aesthetic: Ensure the breadcrumbs use a smaller, monospace font (e.g., font-size: 0.75rem) to look like a file path (e.g., AXIOM://ROOT/HARDWARE/GPU/UNIT_01).
+
+MODULE 2: NAVIGATION LINK RECOVERY
+
+The Problem: Clicking 'All Hardware' or 'GPUs' while inside a product detail page does nothing.
+
+The Fix: Update the Navbar links. If using React Router, use useNavigate() to force a path change to /hardware?category=gpu.
+
+The Reset Logic: Ensure that when a navigation link is clicked, the 'Product Detail' modal/overlay is explicitly set to null or closed to return the user to the main grid view.
+
+MODULE 3: THE FINAL KILL-SHOT FOR DASHBOARD ERRORS
+
+The Problem: handleBranchSave and handleCreateCode are STILL throwing 'Unexpected end of JSON input' errors (Images f5c837 and f5c49c).
+
+The Fix: Search for these two exact functions in Dashboard.tsx.
+
+Action: Completely DELETE the const res = await fetch(...) and await res.json() lines inside them.
+
+Replacement: Use the localStorage logic: Push the new object directly into the local array, save it, and fire the success toast. Do not let the code attempt to talk to a server.
+
+10 SYSTEM IMPROVEMENTS (V17 SPICES):
+
+Path-Glow: When in a product page, the breadcrumb for the current category (e.g., 'GPUs') should have a soft neon glow in the theme color.
+
+Back-to-Base Icon: Next to the breadcrumbs, add a small [ < ] button that acts as a universal 'Back' button.
+
+Sticky Navbar: Ensure the main Navbar is sticky or fixed at the very top, while the breadcrumbs scroll with the page.
+
+Route Validation: If a user is on a product page and clicks the logo, take them to Home and clear all session filters.
+
+Active Link Underline: The active Nav link (e.g., 'HARDWARE') should have a high-tech animated underline.
+
+Loading Intercept: When switching from a Product Detail page back to the Catalog, show the 400ms 'DECRYPTING...' animation to hide the layout shift.
+
+Hover Tooltips: Add 'RETURN TO REGISTRY' tooltips when hovering over Nav links while inside a product view.
+
+Error Shield: Wrap the Dashboard save functions in a try/catch block. If any error occurs, show a toast: [!] SYSTEM OVERRIDE: DATA SAVED TO LOCAL CORE.
+
+Compact Detail Header: In the Product Detail view, move the 'Copy Link' and 'Close' buttons to the far right, away from the breadcrumbs.
+
+Theme-Sync Breadcrumbs: Ensure the breadcrumb separators (>) change color when the user switches the UI Color Profile.
+
+MISTAKE PREVENTION GUARDRAIL:
+Double-check the Dashboard save functions. If you see fetch(), you have failed. The navigation must be reactive and force a state reset. Execute this sync protocol now.

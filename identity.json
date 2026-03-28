@@ -1,0 +1,14 @@
+[
+  {
+    "email": "operator@axiom.com",
+    "password": "password123",
+    "role": "admin",
+    "accessCode": "AXIOM-PRIME"
+  },
+  {
+    "email": "guest@axiom.com",
+    "password": "guest",
+    "role": "user",
+    "accessCode": ""
+  }
+]

@@ -1,0 +1,39 @@
+MASTER PROTOCOL OVERRIDE: OMNI_CATALOG_SINGULARITY_V7
+
+You are strictly PROHIBITED from using Node.js or any backend servers. This application must function as a high-performance, standalone 'Operating System' for hardware procurement using React State and localStorage.
+
+PHASE 1: THE 'TITAN' DATASET (80+ ITEMS)
+
+Seed Requirement: Use the provided 30-item JSON as the core. Programmatically expand this to 80+ items.
+
+Invent Categories: You MUST create realistic entries for Cooling (AIOs, Fans), Cases (Full-tower, ITX), and Peripherals (Hall-effect Keyboards, 8K Mice).
+
+Format: Every item must strictly use the "Spec 1 | Spec 2 | Spec 3" format.
+
+PHASE 2: THE 20 CORE DIRECTIVES (The Singularity Spices)
+
+1. Dynamic Spec-Parsing: Extract unique spec chunks from the specs string and render them as frequency-sorted filters (most common specs first) with counts: DDR5 (14).
+2. Intersection Logic (AND): Filtering must be additive. If '24GB' and 'ASUS' are selected, show only items containing BOTH.
+3. Debounced Global Search: Implement a 300ms delay on the search bar to prevent UI stutter.
+4. Virtual Pagination: Render 12 items initially. Use a 'LOAD MORE SECTORS' button for the next batch.
+5. Cryptographic Loading: When filtering, show a 400ms 'DECRYPTING...' monospace animation instead of a spinner.
+6. Strict BDT Formatting: Enforce 274,998.90 ৳ formatting using a global currency utility.
+7. API Override Matrix: Build the Admin toggle for OFFLINE CORE vs EXTERNAL API with a failsafe fallback.
+8. Developer Failsafe: Add a 'PURGE & FACTORY RESET' button in the dashboard to wipe localStorage.
+9. UI Persistence: Save all active filters/sorts to localStorage so they persist on refresh.
+10. Frequency Sorting: Filters with more matches must appear at the top of the sidebar.
+
+NEW INTELLIGENT DIRECTIVES (V7 SPICES):
+11. Side-by-Side Comparison: Implement a 'COMPARE' checkbox on each card. Allow up to 3 items. Clicking 'COMPARE' opens a modal with a technical grid comparing their specs strings side-by-side.
+12. Hardware Compatibility Engine: If a user selects a CPU, highlight 'Compatible' Motherboards in the grid and dim non-compatible ones based on socket strings in the specs.
+13. Market Trend Analytics: Generate a fake 'Price History' sparkline graph on every product card (based on the price +/- 5% random variations) to show the 'vibe' of market value.
+14. Terminal Navigation (CMD+K): Implement a global keyboard listener. Pressing CMD+K (or CTRL+K) focuses a hidden 'Command Center' search overlay.
+15. RGB Vibe Themes: Add a 'Color Profile' picker in the header (Cyan, Amber, Red, White). Change the CSS variables for the entire site's glows and accents instantly.
+16. Build manifest Export: Add a 'PRINT MANIFEST' button to the cart that generates a clean, themed PDF/Print view of the selected parts for a build quote.
+17. Smart-Categorization: If a product's category is 'gpu', automatically add a 'VRAM' filter header. If it's 'psu', add a 'Wattage' header.
+18. Stock Heatmap: On the dashboard, show a bar chart of 'Category Breakdown' vs 'Stock Value' using your local dataset.
+19. Dynamic SEO Meta: Update the browser tab title and favicon dynamically based on the category or product being viewed.
+20. Shadow-Mode Analytics: Track which products the user clicks most and store it in localStorage. Show a 'RECOMMENDED FOR YOU' section based on this local behavior.
+
+MISTAKE PREVENTION GUARDRAIL:
+Do NOT hardcode filters. You must derive them from the data. Ensure 100% client-side execution. Execute the Singularity Update now

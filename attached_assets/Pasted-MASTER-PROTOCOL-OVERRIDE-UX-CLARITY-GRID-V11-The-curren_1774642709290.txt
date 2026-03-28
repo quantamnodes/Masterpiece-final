@@ -1,0 +1,40 @@
+MASTER PROTOCOL OVERRIDE: UX_CLARITY_GRID_V11
+
+The current Hardware Catalog sidebar is overloaded and causing 'information fatigue'. We are implementing a 'Context-Aware Filter System' to prioritize clarity and organization. Execute the following 10 Architectural Upgrades strictly:
+
+1. Context-Aware Filter Logic (CRITICAL): > * Modify the filter generation script. If a user selects a specific category (e.g., 'GPUs'), HIDE all filter groups that do not belong to that category.
+
+GPU View: Show only Price, Brand, VRAM, Architecture, and TDP.
+
+CPU View: Show only Price, Socket, Cores, and Max Boost.
+
+RAM View: Show only Price, Capacity, Speed, and Timings.
+
+All Hardware View: Show only Category, Price, and Brand.
+
+2. The 'Accordion' UI Protocol: > * Wrap every filter group (Speed, Timings, Voltage, etc.) in a collapsible 'Accordion' component.
+
+Default State: Only 'Categories' and 'Price' should be open by default. Everything else must be collapsed to save vertical space.
+
+3. Active Filter 'Nerve Center': > * At the very top of the Catalog, add an 'ACTIVE FILTERS' area.
+
+When a user checks a box, a small 'Chip' or 'Tag' with an 'X' must appear there. Clicking the 'X' unchecks the filter.
+
+This prevents the user from having to scroll down to find what they checked.
+
+4. Smart Range Sliders: > * For continuous numerical data like Price, Wattage, and Sequential Read Speed, replace the messy checkbox list with a dual-handle Range Slider.
+
+5. Frequency-Based 'Show More': > * If a filter group has more than 6 options, show only the top 5 (most common) and add a '+ View All' button that expands the rest.
+
+6. Empty State Suppression: > * If a specific spec has (0) products available based on the current active filters, grey out the checkbox and move it to the bottom of its list.
+
+7. Visual Category Icons: > * In the 'Categories' list, add small, minimalist SVG icons next to each name (e.g., a tiny chip for CPUs, a tiny fan for Cooling).
+
+8. The 'Quick Clear' System: > * Add a 'Clear All' button at the top of the sidebar and a 'Reset' text link at the header of each individual filter group.
+
+9. Search-in-Filter: > * For long filter lists (like Brand or Socket), add a tiny, magnifying-glass search input at the top of that specific accordion group to filter the checkboxes.
+
+10. Mobile 'Tactical' Drawer: > * On screen widths below 1024px, hide the sidebar completely and replace it with a floating 'FILTER & SORT' button that opens a full-screen slide-out drawer.
+
+MISTAKE PREVENTION GUARDRAIL:
+Do NOT delete the underlying data. Simply change the 'Display' logic of the sidebar. Every filter must still be derived dynamically from the specs string as per the Singularity V7 protocol. Execute these UX fixes now.

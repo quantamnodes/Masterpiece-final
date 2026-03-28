@@ -1,0 +1,56 @@
+MASTER PROTOCOL OVERRIDE: TACTICAL_NAV_SCROLL_V21
+
+The Dashboard navigation menu is exceeding the container width. We are implementing a 'Silent Horizontal Scroll' system to ensure all tabs are accessible without visual clutter. Execute the following styling and logic modules strictly.
+
+MODULE 1: THE INVISIBLE SCROLL CONTAINER
+
+Container Styling: Target the Dashboard navigation bar. Apply overflow-x: auto, white-space: nowrap, and display: flex.
+
+The 'Invisible' Hack: Hide the scrollbar entirely across all browsers:
+
+::-webkit-scrollbar { display: none; }
+
+scrollbar-width: none; (Firefox)
+
+-ms-overflow-style: none; (IE/Edge)
+
+Flex Integrity: Ensure the individual Nav links do NOT shrink: flex-shrink: 0;.
+
+MODULE 2: THE EDGE-FADE GRADIENT (The 'Axiom' Mask)
+
+Visual Hack: To show the user there is more content, apply a CSS mask-image or a Linear Gradient overlay to the left and right edges of the nav container.
+
+Aesthetic: The edges should softly fade into the background black (rgba(10,10,10,0)) so the text appears to vanish into the shadows when scrolled.
+
+MODULE 3: MOUSE-DRAG INTERACTION (UX Fix)
+
+Problem: Desktop users often can't 'swipe' horizontally easily.
+
+Action: Implement a 'Click-and-Drag' scroll script.
+
+Logic: When the user clicks and holds the nav bar, they should be able to 'pull' it left and right to scroll. Change the cursor to cursor: grab on hover and cursor: grabbing while dragging.
+
+10 TACTICAL NAV SPICES (V21):
+
+Scroll-Snapping: Apply scroll-snap-type: x mandatory to the container and scroll-snap-align: start to the links so the menu always stops perfectly aligned on a tab.
+
+Smooth Momentum: Use scroll-behavior: smooth for internal jumps and velocity-based scrolling for drags.
+
+Active Tab Centering: When a tab is clicked (e.g., 'BRANCHES'), the menu should automatically scroll to center that specific tab in the viewport.
+
+Adaptive Arrow-Indicators: If the menu is scrolled all the way to the right, hide the right fade-mask. If all the way to the left, hide the left fade-mask.
+
+Middle-Click Support: Ensure users can use the mouse-wheel (if they have horizontal tilt) to scroll through sectors.
+
+Keyboard Tab-Sync: If the user uses the 'Tab' key to navigate, the scroll position must automatically follow the focus.
+
+Hover-Glow Propagation: When hovering over a tab that is partially masked by the edge-fade, the glow should 'bleed' through the mask for a high-tech effect.
+
+Compact Mode: If the screen width is very small, reduce the horizontal gap between tabs automatically.
+
+Vibration Feedback (Mobile): Add a tiny haptic 'tap' when a user drags the menu to its limit (the 'rubber-band' effect).
+
+Tab Count Badge: At the far right of the nav, add a tiny, subtle number: [ 01/08 ] showing which 'Sector' (tab) is currently in focus.
+
+MISTAKE PREVENTION GUARDRAIL:
+Do NOT use an external horizontal-scroll library. Write this using clean CSS and a simple React useRef for the dragging logic. Maintain the dark operator aesthetic. Execute the Tactical Scroll now.

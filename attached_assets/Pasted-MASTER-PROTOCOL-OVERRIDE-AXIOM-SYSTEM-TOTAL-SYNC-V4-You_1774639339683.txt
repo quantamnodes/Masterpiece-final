@@ -1,0 +1,62 @@
+MASTER PROTOCOL OVERRIDE: AXIOM_SYSTEM_TOTAL_SYNC_V4
+
+You are hereby strictly PROHIBITED from initializing any Node.js, Express, PostgreSQL, or external backend APIs. This entire system must function as a 100% standalone, browser-native 'Offline-First' application using React State synchronized exclusively with localStorage. >
+MISTAKE PREVENTION GUARDRAIL: Before writing a single line of code, scan Account.tsx, Settings.tsx, and Dashboard.tsx. You must completely purge every const res = await fetch(...) block used for saving, updating, or deleting data. Failure to eliminate these API calls will result in 'Unexpected end of JSON input' crashes and waste my points.
+
+EXECUTE THE FOLLOWING ARCHITECTURAL MODULES STRICTLY:
+
+MODULE A: THE AUTHENTICATION BRIDGE (Account.tsx)
+
+The Bug: Registration is hardcoded and crashing due to dead backend calls.
+
+The Fix: Update handleRegister to intercept the form. Check localStorage.getItem('axiom_access_codes').
+
+Validation: If the code entered matches a generated code in that local array, grant access and assign the specific role linked to that code. Only fall back to the string AXIOM-PRIME as a master override.
+
+MODULE B: SETTINGS PERSISTENCE (Settings.tsx)
+
+The Bug: 'SAVE SETTINGS' triggers a 'Failed to save' POST error.
+
+The Fix: Add a useEffect to load axiom_system_settings from localStorage on mount.
+
+Save Logic: Rewrite handleSaveSettings to take all form data (Email, SMTP, etc.) and save it locally: localStorage.setItem('axiom_system_settings', JSON.stringify(settings)).
+
+Feedback: On success, trigger: toast({ title: 'TRANSMISSION UPDATED', description: 'System configuration saved to local core.' }).
+
+MODULE C: INVENTORY DATA CORE (Dashboard.tsx - Products Tab)
+
+Boot Loader: On component mount, check localStorage.getItem('axiom_inventory').
+
+If null: Perform a single local fetch('./products.json') to seed the database with Axiom hardware defaults, load into state, and commit to localStorage.
+
+If data exists: Parse and hydrate the inventoryProducts React state immediately.
+
+MODULE D: INVENTORY COMMAND INTERFACE (CRUD)
+
+Dynamic Create/Edit Mode: Implement a unified form for 'New Listing' and 'Edit Existing'. Clicking 'Edit' in the registry must auto-populate the form and switch the button to 'UPDATE LISTING'.
+
+Validation: Intercept all submissions (e.preventDefault()). Price must be a positive float; Stock must be a non-negative integer. Block creation if the product name already exists (unless editing).
+
+Automated Status: Derive status automatically: Stock === 0 ? 'OUT OF STOCK' : Stock < 5 ? 'CRITICAL STOCK' : 'ACTIVE'.
+
+Form Reset: On every successful commit, purge all form fields and reset the Image Preview.
+
+MODULE E: ADVANCED REGISTRY UI (Data Table)
+
+Real-Time Filter: Add a 'Global Search' bar and 'Category Filter' dropdown above the inventory table. Filter in real-time using local state (no server requests).
+
+Visual Hardening: >     * Render stock counts in high-visibility monospace font.
+
+If stock is < 5, give the row background a translucent red glow (rgba(220, 38, 38, 0.1)).
+
+Show a 40px circular thumbnail of the hardware in the table.
+
+Action Controls: Every row must have functional 'Modify' (edit) and 'Purge' (delete) icons.
+
+MODULE F: SYSTEM INTEGRITY & ERROR SUPPRESSION
+
+Export Protocol: Add a button labeled 'EXPORT REGISTRY'. On click, generate a downloadable axiom_inventory_backup.json file of the current localStorage state.
+
+Error Handling: Ensure ALL 'Access Denied' or 'Failed to Save' errors across the app are handled cleanly via UI Toasts, NEVER raw JSON or console errors.
+
+Verify that 100% of data manipulation uses local array methods (.map, .filter, .push) and localStorage. Maintain the dark, operator-portal aesthetic and execute this total synchronization now.

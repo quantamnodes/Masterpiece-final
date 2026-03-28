@@ -1,0 +1,51 @@
+MASTER PROTOCOL OVERRIDE: TACTICAL_PAGINATION_V16
+
+The current 'Load More' system is inefficient for large datasets. We are refactoring the Hardware Catalog to use a multi-page 'Sector' system. Execute the following modules strictly. No backend code is permitted.
+
+MODULE 1: DATA SLICING LOGIC
+
+Action: Remove the 'Load More' state and button.
+
+Logic: Implement a constant ITEMS_PER_PAGE = 20.
+
+Pagination State: Add a currentPage React state (default to 1).
+
+Rendering: Calculate the visible products using .slice():
+const visibleProducts = filteredProducts.slice((currentPage - 1) * ITEMS_PER_PAGE, currentPage * ITEMS_PER_PAGE).
+
+Auto-Reset: If the user changes a filter or search query, the currentPage must automatically reset to 1.
+
+MODULE 2: THE NAV-TERMINAL UI
+
+Location: At the bottom of the product grid, replace 'LOAD MORE SECTORS' with a horizontal 'SECTOR SELECTOR' bar.
+
+Style: Render buttons for each page number: [ 01 ] [ 02 ] [ 03 ].
+
+Active State: The current page number must have a high-intensity glow in the current theme color.
+
+Navigation: Add [ PREV ] and [ NEXT ] tactical buttons on the ends of the number list.
+
+10 ADVANCED ARCHITECT DIRECTIVES (V16 SPICES):
+
+URL Synchronization: Use URLSearchParams. When a page is changed, update the URL (e.g., ?page=2). On page load, the app must read this URL and jump to the correct page automatically.
+
+Smooth Page Transitions: When switching pages, the product grid must briefly fade out and slide back in (using Framer Motion or CSS Transitions) to prevent a jarring visual "snap."
+
+Sector Stats: Replace the 'Showing 12 of 16' text with: DISPLAYING UPLINKS [START_INDEX] - [END_INDEX] OF [TOTAL].
+
+Keyboard Nav: Implement a global event listener. Pressing the Left Arrow or Right Arrow keys must turn the page.
+
+Fast-Travel Buttons: If there are more than 5 pages, add [ FIRST ] and [ LAST ] buttons to the navigation bar.
+
+Auto-Scroll Protocol: Every time a page is changed, the browser must automatically scroll the user back to the top of the product grid.
+
+Hover Previews: When hovering over a page number button, show a tiny tooltip: 'PREVIEW SECTOR [X]'.
+
+Jump-to-Sector Input: If there are more than 10 pages, add a small input box labeled 'GO TO:' where users can type a page number and hit Enter.
+
+Responsive Folding: On mobile screens, only show the Prev, Current, and Next buttons to avoid horizontal overflow.
+
+Data Integrity Check: If a user manually types a page number in the URL that doesn't exist (e.g., Page 99), the system must gracefully redirect them to Page 1 with a 'SECTOR NOT FOUND' toast.
+
+MISTAKE PREVENTION GUARDRAIL:
+Do NOT use an external pagination library. Write the logic using native JavaScript .slice() and .map(). Ensure 100% of this remains serverless. Execute the Pagination Refactor now.

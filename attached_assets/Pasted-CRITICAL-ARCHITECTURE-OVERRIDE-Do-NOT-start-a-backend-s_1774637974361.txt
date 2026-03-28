@@ -1,0 +1,42 @@
+CRITICAL ARCHITECTURE OVERRIDE: Do NOT start a backend server, Node.js environment, or any external database. I explicitly require a 100% standalone, serverless 'Offline-First' architecture. >
+We are faking a secure backend using strictly vanilla JavaScript and the browser's localStorage to prevent any 'Failed to execute json' errors. Implement the following logic exactly:
+
+1. The Boot Sequence (Seed Data): > * On page load, check localStorage.getItem('axiom_users').
+
+If it returns null, perform a one-time fetch('./identity.json'), parse the array, and save it via localStorage.setItem('axiom_users', JSON.stringify(data)).
+
+If it exists, skip the fetch entirely. This is our local database.
+
+2. Destroy All APIs: > * Scan the authentication JS file and completely delete any fetch() calls pointing to /api/login, /api/signup, or Supabase/external services.
+
+3. 'Create Account' Protocol (With Validation):
+
+When a user registers, intercept the form submission (e.preventDefault()).
+
+Validation: Pull the axiom_users array from localStorage. Check if the entered 'SECURE CHANNEL' (email) already exists. If it does, throw a UI error: ACCESS DENIED: IDENTITY ALREADY REGISTERED.
+
+Role Assignment: If the optional 'EMPLOYEE ACCESS CODE' field matches the string 'AXIOM-PRIME', assign them the role of "admin". Otherwise, default to "user".
+
+Push the new user object into the array and save it back to localStorage.
+
+4. 'Sign In' Protocol (With Simulated Latency):
+
+On submission, wrap the logic in a setTimeout of 800ms. This simulates a secure server handshake and makes the UI feel authentic.
+
+Validate the 'SECURE CHANNEL' and 'ACCESS CODE' against the axiom_users array.
+
+5. Session State & Routing:
+
+On successful validation, save { email: user.email, role: user.role, timestamp: Date.now() } to localStorage.setItem('axiom_session').
+
+Immediately execute window.location.href = '/products.html' (or your equivalent main page route).
+
+6. The Vibe & Error Handling:
+
+NEVER expose raw JSON, console errors, or fetch failures to the UI.
+
+All error states must be injected into the DOM as stark, red, monospace text (e.g., [!] ERROR: INVALID CREDENTIALS).
+
+Disable the submit button and show a CSS loading spinner or 'AUTHENTICATING...' text during the 800ms simulated delay.
+
+Write the JavaScript to execute this exact local architecture now.

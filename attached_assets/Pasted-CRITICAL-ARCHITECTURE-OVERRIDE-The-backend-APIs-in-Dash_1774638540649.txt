@@ -1,0 +1,45 @@
+CRITICAL ARCHITECTURE OVERRIDE: The backend APIs in Dashboard.tsx are fundamentally broken. I require this entire Dashboard to be completely decoupled from any external server. We are migrating to a 100% 'Offline-First' architecture using React State synchronized with localStorage.
+
+Execute this comprehensive refactor of Dashboard.tsx strictly following these specifications:
+
+PHASE 1: The Local Database Engine (Initialization & Sync)
+
+Set up React state for branches and accessCodes.
+
+Implement a useEffect on mount to hydrate state from localStorage.getItem('axiom_branches') and localStorage.getItem('axiom_access_codes'). Default to [] if null.
+
+Crucial: Ensure the 'BRANCH (managers only)' <select> dropdown in the Generate Access Code form dynamically populates its <option> tags by mapping over the branches state. If no branches exist, show a disabled option: 'No branches available - Create one first'.
+
+PHASE 2: Branch Management System (CRUD)
+
+Create (handleBranchSave): Intercept the form (e.preventDefault()).
+
+Validation: Check if a branch with the same name already exists in state. If yes, fire a destructive toast: toast({ title: "CONFLICT", description: "Branch name already registered." }) and abort.
+
+Creation: Generate a payload: { id: Date.now().toString(), name, location, contact, status: 'Active', createdAt: new Date().toISOString() }.
+
+Save & Clear: Push to state, stringify to localStorage, fire a success toast ("BRANCH SECURED"), and reset the form fields to empty.
+
+Delete (handleDeleteBranch): Add a function to filter out a branch by ID from both React state and localStorage. Add a small 'Trash' or 'Delete' icon to the Branches table to trigger this.
+
+PHASE 3: Access Code Infrastructure
+
+Generate (handleCreateCode): Intercept the form (e.preventDefault()).
+
+Generation: Create a highly secure-looking string: `AXIOM-${Math.random().toString(36).substring(2, 6).toUpperCase()}-${Math.random().toString(36).substring(2, 6).toUpperCase()}` (e.g., AXIOM-X8B9-Q2M1).
+
+Payload: { id: Date.now().toString(), code, role, branchId, label, status: 'Valid', createdBy: 'Admin' }.
+
+Save & Clear: Update state/localStorage, fire success toast ("SECURITY CODE GENERATED"), and reset the form.
+
+Revoke (handleRevokeCode): Add a function to delete or change the status of a code to 'Revoked'. Add a 'Revoke' button to the Access Codes table row.
+
+PHASE 4: UI / UX Hardening
+
+Data Tables: Map the tables directly to your React state. They must update instantly without page reloads.
+
+Empty States: If the tables are empty, show a sleek, dimmed message: "NO DATA FOUND IN LOCAL REGISTRY".
+
+Error Handling: Completely purge all fetch() calls. Never expose raw JSON errors or [plugin:runtime-error] overlays. Catch all edge cases with clean UI Toasts.
+
+Write the updated Dashboard.tsx code now. Keep the dark, operator-portal aesthetic pristine.

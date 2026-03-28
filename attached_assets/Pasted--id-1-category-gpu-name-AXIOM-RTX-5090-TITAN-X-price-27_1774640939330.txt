@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1, "category": "gpu", "name": "AXIOM RTX 5090 TITAN X", "price": 274998.90, "stock": 3,
+    "specs": "24GB GDDR7 | 384-bit | 3.2GHz Boost | PCIe 5.0",
+    "image": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=600&q=80"
+  },
+  {
+    "id": 2, "category": "gpu", "name": "AXIOM RTX 5080 PHANTOM", "price": 120998.90, "stock": 15,
+    "specs": "16GB GDDR7 | 256-bit | 2.9GHz Boost | PCIe 5.0",
+    "image": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=600&q=80"
+  },
+  {
+    "id": 3, "category": "gpu", "name": "AXIOM RX 9900 XTX VEGA", "price": 110998.90, "stock": 8,
+    "specs": "24GB GDDR6 | 384-bit | RDNA 4 | PCIe 5.0",
+    "image": "https://images.unsplash.com/photo-1600003014755-ba31aa59c4b6?w=600&q=80"
+  },
+  {
+    "id": 4, "category": "gpu", "name": "AXIOM RTX 4070 SUPER ELITE", "price": 85998.90, "stock": 22,
+    "specs": "12GB GDDR6X | 192-bit | DLSS 3.5 | PCIe 4.0",
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600&q=80"
+  },
+  {
+    "id": 5, "category": "gpu", "name": "AXIOM ARC A990 BATTLEMAGE", "price": 45998.90, "stock": 40,
+    "specs": "16GB GDDR6 | 256-bit | XeSS 2.0 | PCIe 4.0",
+    "image": "https://images.unsplash.com/photo-1628770402477-40b188c1c4f5?w=600&q=80"
+  },
+  {
+    "id": 6, "category": "motherboard", "name": "AXIOM Z890 STORM", "price": 76998.90, "stock": 12,
+    "specs": "LGA 1851 | DDR5 8200MHz+ | E-ATX | Wi-Fi 7",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80"
+  },
+  {
+    "id": 7, "category": "motherboard", "name": "AXIOM X670E PRO", "price": 54998.90, "stock": 0,
+    "specs": "AM5 | DDR5 7600MHz+ | ATX | PCIe 5.0 x16",
+    "image": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=600&q=80"
+  },
+  {
+    "id": 8, "category": "motherboard", "name": "AXIOM B650 TOMAHAWK", "price": 28998.90, "stock": 30,
+    "specs": "AM5 | DDR5 6400MHz | ATX | 14+2+1 Power Phases",
+    "image": "https://images.unsplash.com/photo-1628527304948-06157ee3c8a6?w=600&q=80"
+  },
+  {
+    "id": 9, "category": "motherboard", "name": "AXIOM Z790 AORUS", "price": 42998.90, "stock": 18,
+    "specs": "LGA 1700 | DDR5 7200MHz | ATX | 4x M.2 Slots",
+    "image": "https://images.unsplash.com/photo-1563203369-26f2e4a5ccf7?w=600&q=80"
+  },
+  {
+    "id": 10, "category": "motherboard", "name": "AXIOM B760M MORTAR", "price": 21998.90, "stock": 45,
+    "specs": "LGA 1700 | DDR5 6000MHz | Micro-ATX | Wi-Fi 6E",
+    "image": "https://images.unsplash.com/photo-1597848212624-a19eb35e2651?w=600&q=80"
+  },
+  {
+    "id": 11, "category": "cpu", "name": "AXIOM CORE i9-15900K", "price": 72998.90, "stock": 10,
+    "specs": "24 Cores (8P+16E) | 32 Threads | 6.2GHz Boost",
+    "image": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=600&q=80"
+  },
+  {
+    "id": 12, "category": "cpu", "name": "AXIOM RYZEN 9 9950X", "price": 74998.90, "stock": 5,
+    "specs": "16 Cores | 32 Threads | 5.8GHz Boost | Zen 5",
+    "image": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=600&q=80"
+  },
+  {
+    "id": 13, "category": "cpu", "name": "AXIOM CORE i7-14700K", "price": 48998.90, "stock": 25,
+    "specs": "20 Cores (8P+12E) | 28 Threads | 5.6GHz Boost",
+    "image": "https://images.unsplash.com/photo-1628770402477-40b188c1c4f5?w=600&q=80"
+  },
+  {
+    "id": 14, "category": "cpu", "name": "AXIOM RYZEN 7 7800X3D", "price": 45998.90, "stock": 4,
+    "specs": "8 Cores | 16 Threads | 5.0GHz | 96MB L3 Cache",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80"
+  },
+  {
+    "id": 15, "category": "cpu", "name": "AXIOM CORE i5-13600K", "price": 32998.90, "stock": 50,
+    "specs": "14 Cores (6P+8E) | 20 Threads | 5.1GHz Boost",
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600&q=80"
+  },
+  {
+    "id": 16, "category": "ram", "name": "AXIOM DDR5-8000 HYPERION 64GB", "price": 43998.90, "stock": 6,
+    "specs": "64GB (2x32GB) | 8000MHz | CL38 | RGB",
+    "image": "https://images.unsplash.com/photo-1562976540-1502c2145186?w=600&q=80"
+  },
+  {
+    "id": 17, "category": "ram", "name": "AXIOM DDR5-6000 TRIDENT 32GB", "price": 18998.90, "stock": 35,
+    "specs": "32GB (2x16GB) | 6000MHz | CL30 | AMD EXPO",
+    "image": "https://images.unsplash.com/photo-1541029071515-84cc54f84dc5?w=600&q=80"
+  },
+  {
+    "id": 18, "category": "ram", "name": "AXIOM DDR5-6400 DOMINATOR 32GB", "price": 21998.90, "stock": 20,
+    "specs": "32GB (2x16GB) | 6400MHz | CL32 | Intel XMP 3.0",
+    "image": "https://images.unsplash.com/photo-1562976540-1502c2145186?w=600&q=80"
+  },
+  {
+    "id": 19, "category": "ram", "name": "AXIOM DDR4-3600 VENGEANCE 32GB", "price": 9998.90, "stock": 60,
+    "specs": "32GB (2x16GB) | 3600MHz | CL18 | Low Profile",
+    "image": "https://images.unsplash.com/photo-1541029071515-84cc54f84dc5?w=600&q=80"
+  },
+  {
+    "id": 20, "category": "ram", "name": "AXIOM DDR4-3200 FURY 16GB", "price": 5998.90, "stock": 100,
+    "specs": "16GB (2x8GB) | 3200MHz | CL16 | Stealth Black",
+    "image": "https://images.unsplash.com/photo-1562976540-1502c2145186?w=600&q=80"
+  },
+  {
+    "id": 21, "category": "ssd", "name": "AXIOM GEN5 NVMe 4TB PRO", "price": 45998.90, "stock": 8,
+    "specs": "4TB | PCIe 5.0 x4 | Read: 12,000 MB/s | Write: 11,000 MB/s",
+    "image": "https://images.unsplash.com/photo-1628527304948-06157ee3c8a6?w=600&q=80"
+  },
+  {
+    "id": 22, "category": "ssd", "name": "AXIOM GEN4 NVMe 2TB BLACK", "price": 18998.90, "stock": 40,
+    "specs": "2TB | PCIe 4.0 x4 | Read: 7,300 MB/s | Write: 6,800 MB/s",
+    "image": "https://images.unsplash.com/photo-1597848212624-a19eb35e2651?w=600&q=80"
+  },
+  {
+    "id": 23, "category": "ssd", "name": "AXIOM GEN4 NVMe 1TB PLUS", "price": 10998.90, "stock": 75,
+    "specs": "1TB | PCIe 4.0 x4 | Read: 6,600 MB/s | Write: 5,000 MB/s",
+    "image": "https://images.unsplash.com/photo-1628527304948-06157ee3c8a6?w=600&q=80"
+  },
+  {
+    "id": 24, "category": "ssd", "name": "AXIOM SATA 2TB EVO", "price": 12998.90, "stock": 30,
+    "specs": "2TB | 2.5\" SATA III | Read: 560 MB/s | Write: 530 MB/s",
+    "image": "https://images.unsplash.com/photo-1597848212624-a19eb35e2651?w=600&q=80"
+  },
+  {
+    "id": 25, "category": "ssd", "name": "AXIOM GEN3 NVMe 1TB BASIC", "price": 6998.90, "stock": 120,
+    "specs": "1TB | PCIe 3.0 x4 | Read: 3,500 MB/s | Write: 3,000 MB/s",
+    "image": "https://images.unsplash.com/photo-1628527304948-06157ee3c8a6?w=600&q=80"
+  },
+  {
+    "id": 26, "category": "psu", "name": "AXIOM 1200W PLATINUM ATX 3.0", "price": 28998.90, "stock": 15,
+    "specs": "1200W | 80+ Platinum | Fully Modular | PCIe 5.0 Ready",
+    "image": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=600&q=80"
+  },
+  {
+    "id": 27, "category": "psu", "name": "AXIOM 1000W GOLD MODULAR", "price": 19998.90, "stock": 25,
+    "specs": "1000W | 80+ Gold | Fully Modular | 135mm FDB Fan",
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600&q=80"
+  },
+  {
+    "id": 28, "category": "psu", "name": "AXIOM 850W GOLD MODULAR", "price": 14998.90, "stock": 45,
+    "specs": "850W | 80+ Gold | Fully Modular | Compact Size",
+    "image": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=600&q=80"
+  },
+  {
+    "id": 29, "category": "psu", "name": "AXIOM 750W BRONZE SEMI", "price": 9998.90, "stock": 60,
+    "specs": "750W | 80+ Bronze | Semi-Modular | Black Cables",
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600&q=80"
+  },
+  {
+    "id": 30, "category": "psu", "name": "AXIOM 650W BRONZE", "price": 6998.90, "stock": 80,
+    "specs": "650W | 80+ Bronze | Non-Modular | Flat Cables",
+    "image": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=600&q=80"
+  }
+]

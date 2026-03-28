@@ -1,0 +1,64 @@
+MASTER PROTOCOL OVERRIDE: NEXUS_DATA_SINGULARITY_V10
+
+You are strictly PROHIBITED from writing Node.js backend code. We are upgrading the frontend to act as a localized Operating System with a highly advanced, indestructible 'Bring Your Own Database' (BYOD) routing engine. Execute the following modules and advanced directives with absolute precision.
+
+PHASE 1: THE 'TITAN' LOCAL CORE (Data Engine)
+
+Use the existing 30-item dataset as a seed.
+
+Procedural Expansion: Write a highly efficient procedural generation utility that runs ONLY ONCE on initial load. It must multiply and vary the 30 items to create a robust 150+ item database spanning all PC building categories (Monitors, Cooling/AIOs/Fans, Cases/ITX, Peripherals/Keyboards/Mice, Networking).
+
+Format: Every item must use the "Spec 1 | Spec 2" string format.
+
+Persistence: Save this massive dataset to localStorage.getItem('axiom_local_core'). This is our indestructible offline fallback.
+
+PHASE 2: THE 'NEXUS' API CONTROL PANEL
+
+Create a settings tab in the Admin Dashboard: 'NEXUS DATA ROUTING'.
+
+The UI Switchboard: Build a sleek toggle: [ MODE: LOCAL CORE ] <---> [ MODE: REMOTE UPLINK ]. Make the toggle state visually distinct (e.g., solid blue for Local, pulsing green dot for Remote).
+
+If Remote is Active, reveal this secure form:
+
+PRIMARY ENDPOINT URL
+
+FALLBACK API URL (Secondary Endpoint Failsafe)
+
+AUTHORIZATION HEADER / BEARER TOKEN (Mask this input like a password).
+
+Schema Mapping UI: Build a 'Data Mapper' below the inputs allowing the admin to map external API keys to Axiom's internal keys (e.g., Input: "productName" -> Maps to: "name").
+
+Save all routing configurations to localStorage.getItem('axiom_nexus_config').
+
+PHASE 3: LIVE PING & EXPORT UTILITIES
+
+Live Ping Dashboard: Add a 'PING UPLINK' button that attempts a dry-run fetch(). Show a green 'CONNECTION ESTABLISHED' or red 'UPLINK FAILED' toast. Next to it, render a mini sparkline graph or text indicator showing the Response Time (in milliseconds) of the last 5 API fetches.
+
+Titan Payload Export: Add a 'DOWNLOAD CORE SCHEMA' button. This packages the locally generated 150+ item database into a .json file download, allowing the admin to easily upload it to Supabase or MongoDB later.
+
+PHASE 4: THE 'CIRCUIT BREAKER' FETCH PROTOCOL
+
+Completely rewrite how the Catalog and Dashboard fetch product data using a global utility (e.g., useAxiomData).
+
+Logic Flow: Check axiom_nexus_config. IF LOCAL: Immediately hydrate using axiom_local_core. IF REMOTE: Execute the following Failsafe matrix:
+
+TTL Caching (SWR): Cache successful remote responses in localStorage.getItem('axiom_remote_cache') with a 5-minute timestamp. If navigating, serve the cache instantly while fetching fresh data in the background.
+
+The 3000ms Breaker: Wrap the fetch() call in a strict 3000ms timeout using AbortController.
+
+Multi-Endpoint Failsafe: Try Primary API -> Try Fallback API -> Revert to Local Core.
+
+The Critical Failsafe: If the remote API times out, returns a 404/500, or sends completely unreadable JSON, the Circuit Breaker must 'trip'. Instantly abort the fetch, fire a red UI Toast: [!] REMOTE UPLINK SEVERED - INITIATING LOCAL FALLBACK, and seamlessly hydrate the UI using axiom_local_core with zero user downtime.
+
+PHASE 5: VALIDATION, MUTATION & UX INTEGRITY
+
+Global Status Indicator: In the main website's top navigation bar, add a persistent, pulsing 8px dot: Green (Remote API Active), Yellow (Serving Remote Cache), Red (Local Core Fallback).
+
+Smart Type Validation: Before rendering remote data, run a validator. Ensure incoming data has id, name, and price. If a few specific items are missing these, silently filter those corrupted items out rather than crashing the page.
+
+Mock Order Mutation: Make the local core reactive. Add a 'SIMULATE PURCHASE' button on product cards in Dev Mode. Clicking it reduces the stock count in localStorage, proving the offline database handles live mutations.
+
+Auto-Polling Sync: Add a toggle in the dashboard for 'LIVE SYNC'. If enabled, automatically run a silent background fetch() to the remote API every 60 seconds to update stock levels.
+
+MISTAKE PREVENTION GUARDRAIL:
+Do NOT use external libraries like Axios; strictly use native fetch with AbortController. Ensure 100% of this runs client-side. The app must never crash if an API URL is invalid. Execute this enterprise update now.

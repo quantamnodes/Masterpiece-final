@@ -1,0 +1,45 @@
+CRITICAL REFACTOR: HORIZONTAL_NAV_OVERRIDE_V21.1
+
+MISTAKE CORRECTION: My dashboard navigation is currently scrolling top-to-bottom (vertically), which is BROKEN. It must be a 100% Horizontal (Left-to-Right) invisible scroll. You are strictly FORBIDDEN from adding vertical height or wrapping these items.
+
+EXECUTE THE FOLLOWING CSS & LOGIC FIXES:
+
+MODULE 1: THE HORIZONTAL AXIS LOCK
+
+Container Styling: Target the nav container in the Dashboard.
+
+Force Horizontal: Apply display: flex !important;, flex-direction: row !important;, and flex-wrap: nowrap !important;.
+
+Overflow Lock: Apply overflow-x: auto !important; and overflow-y: hidden !important;.
+
+Item Integrity: Every Nav item (Overview, Products, etc.) must have flex-shrink: 0; and white-space: nowrap; so they stay in one single long line.
+
+MODULE 2: INVISIBLE SCROLLBAR (X-AXIS)
+
+Completely hide the scrollbar while maintaining the ability to scroll left-to-right:
+
+scrollbar-width: none; (Firefox)
+
+&::-webkit-scrollbar { display: none; } (Chrome/Safari)
+
+MODULE 3: TACTICAL DRAG-TO-SCROLL (The Logic Fix)
+
+Use a useRef and useEffect to implement a Horizontal-only click-and-drag.
+
+Logic: When dragging, the script must manipulate scrollLeft, not scrollTop.
+
+Visual Feedback: Add a subtle cursor: grab when hovering and cursor: grabbing when the user is actively pulling the menu.
+
+5 ARCHITECTURAL IMPROVEMENTS:
+
+Edge-Fade Mask: Apply a mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent) so the tabs fade into the shadows at the edges of the screen.
+
+Active Tab Snap: When a tab is selected, use element.scrollIntoView({ behavior: 'smooth', inline: 'center' }) to center the active tab.
+
+Wheel-Sync: Intercept the vertical mouse wheel. If the mouse is over the Nav, convert vertical wheel movement into horizontal scroll movement.
+
+Tactical Glow: The underline for the active tab must remain pinned to the bottom of the tab, even while scrolling.
+
+Haptic Resistance: When the user reaches the end of the scroll (left or right), add a subtle "bounce" or "rubber-band" effect using CSS transitions.
+
+GUARDRAIL: Check your work. If the menu items wrap to a second line, you have failed. They must stay in a single, infinite horizontal line. Execute now.

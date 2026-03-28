@@ -1,0 +1,42 @@
+"MASTER PROTOCOL OVERRIDE: SYSTEM_REINTEGRATION_V14
+
+I am experiencing 'Dead UI' symptoms. Many of my navigation buttons are non-functional, and the login system is still crashing with JSON errors. We are moving to a 100% 'Offline-First' architecture and refactoring the UI layout. Execute these 5 Modules strictly:
+
+MODULE 1: THE THEME ENGINE RELOCATION
+
+Action: Remove the color theme circles (Cyan, Amber, Red, White) from the main header.
+
+Re-Home: Move these color-changing circles into the Profile/User Dropdown Menu. Create a section labeled 'INTERFACE COLOR PROFILE' inside that dropdown.
+
+Logic: Ensure clicking a circle still instantly updates the CSS variables (primary-glow, accent-color, etc.) across the entire site.
+
+MODULE 2: NAVIGATION WIRING (Hardware Dropdown)
+
+Action: Your 'Hardware' dropdown links (GPUs, CPUs, etc.) currently do nothing.
+
+The Fix: Wire every link in that menu to navigate to your Catalog page with a URL parameter (e.g., /hardware?category=gpu).
+
+Integration: Ensure the Catalog page's useEffect reads this parameter and automatically applies the correct category filter on load.
+
+MODULE 3: THE 'GHOST API' ELIMINATION (Login Fix)
+
+The Bug: The 'Unexpected end of JSON input' error is caused by fetch() hitting a dead endpoint.
+
+The Fix: Scan the login/sign-in logic. Completely replace the fetch() request with a local check against localStorage.getItem('axiom_users') (or identity.json fallback).
+
+Feedback: If the check fails, display the 'ACCESS DENIED' red text in the UI instead of letting the app crash.
+
+MODULE 4: BUTTON 'TACTICAL' FEEDBACK
+
+Animation: Add a subtle 'Depress' animation (transform: scale(0.95)) and a brief 'glitch' or glow pulse to every primary button when clicked.
+
+The Vibe: Buttons should feel like physical mechanical switches on a terminal.
+
+MODULE 5: THEME PERSISTENCE
+
+Action: When a user selects a color profile from the new Profile menu location, save that choice to localStorage.setItem('axiom_theme_pref', color).
+
+Load Logic: On every page load, the site must check this key and apply the saved color immediately so the user doesn't have to re-select it every time.
+
+MISTAKE PREVENTION GUARDRAIL:
+Do NOT attempt to fix the JSON error by starting a backend server. Fix it by removing the fetch and using localStorage. Execute this UI/UX refactor now.

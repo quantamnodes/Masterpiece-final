@@ -1,0 +1,42 @@
+CRITICAL PROTOCOL OVERRIDE: PUBLIC_CONTACT_AND_TICKETING_V2
+
+You are strictly FORBIDDEN from attempting to connect this page to Node.js, Express, Nodemailer, EmailJS, or any external SMTP API. The public Contact UI and Ticketing system must function as a 100% serverless, browser-native application using React State and localStorage.
+
+EXECUTE THE FOLLOWING ARCHITECTURAL MODULES STRICTLY:
+
+PHASE 1: GRANULAR HYDRATION (The UI Settings)
+
+Add a useEffect on the public Contact component to read localStorage.getItem('axiom_system_settings').
+
+Granular Fallback Logic: Parse the object. For each individual field, if the value is missing or empty, fall back to the Axiom default.
+
+Email fallback -> ops@axiomcraft.systems
+
+Phone fallback -> +1 (800) AXIOM-00
+
+Address fallback -> Austin, TX 78701
+
+UI Mapping: Dynamically inject these validated values into the 'TRANSMISSION', 'DIRECT LINE', and 'COORDINATES' display cards.
+
+PHASE 2: SECURE TICKETING ENGINE (Local Mock)
+
+Intercept the 'OPEN A TICKET' form submission (e.preventDefault()).
+
+Validation: Ensure Name, Email, Category, and Payload are not empty.
+
+Simulated Latency: When submitted, change the button text/state to 'ENCRYPTING TRANSMISSION...' and disable it for 800ms to simulate a secure network handshake.
+
+Data Schema: Generate a highly structured ticket object:
+{ id: 'TKT-' + Math.random().toString(36).substring(2, 6).toUpperCase(), senderName, senderEmail, category, message, status: 'OPEN', timestamp: new Date().toISOString() }
+
+Persistence: Pull the existing axiom_support_tickets array from localStorage (default to [] if null), push the new ticket object into it, and save it back.
+
+PHASE 3: UX FEEDBACK & RESET
+
+After the 800ms delay and successful save, trigger a thematic UI Toast:
+toast({ title: 'TRANSMISSION SECURED', description: 'Ticket [ID] logged. An operator will review your payload shortly.' })
+
+Instantly reset all form fields to empty and restore the submit button to its default state.
+
+MISTAKE PREVENTION GUARDRAIL:
+Scan your code before rendering. If you have included await fetch() or any external mailing library, you have failed the prompt. 100% of data flow must be routed to localStorage. Execute this update now.

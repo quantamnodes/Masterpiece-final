@@ -1,0 +1,40 @@
+MASTER PROTOCOL OVERRIDE: SIDEBAR_MINIMALISM_V13
+
+The current Hardware Catalog sidebar is technically impressive but visually cluttered. We are refactoring the sidebar to follow a 'Minimalist-First' approach. Execute the following logic strictly:
+
+1. The 'Rule of Three' (Default State):
+
+On page load, only the first three filter groups (e.g., Categories, Price Range, and Brand) should be in an 'OPEN' (expanded) state.
+
+Every other group (VRAM, TDP, Socket, etc.) must be 'CLOSED' (collapsed) by default.
+
+2. Interactive Toggles:
+
+Every filter group header must be a clickable toggle.
+
+Clicking an open header must collapse it; clicking a closed header must expand it.
+
+3. Important-Only Truncation:
+
+Inside every expanded filter group, show ONLY the single most frequent option (the one with the highest count).
+
+Below that single option, add a small, clickable [ + VIEW MORE ] text link.
+
+Clicking [ + VIEW MORE ] must expand the full list of checkboxes for that specific group.
+
+ADDITIONAL 5 INTELLIGENT UX UPGRADES:
+
+1. Technical 'Quick-View' Search: Add a tiny, minimalist search bar at the very top of the sidebar. This isn't for products—it's for filters. If I type 'DDR5', it should automatically open the 'Memory' group and highlight the DDR5 checkbox.
+2. Logic Grouping (Headers): Instead of one long list, divide the sidebar into three distinct visual blocks with thin horizontal lines:
+
+PRIMARY: Category, Price, Brand.
+
+PERFORMANCE: CPU/GPU specs (TDP, VRAM, Clock).
+
+PHYSICAL: Case size, Cooler height, Fan counts.
+3. Filter 'Heat' Indicators: Next to the category names (like 'GPUs'), add a small colored dot. Green if there are many products in stock, Yellow if low stock, and Red if everything in that category is out of stock.
+4. Active Filter Hub: At the top of the sidebar, render a 'CLEAR ALL' button and small tags for every active filter. This is crucial since we are hiding most options behind 'View More.'
+5. Sticky Price Slider: Convert the Price inputs into a high-fidelity Range Slider that stays pinned to the top of the sidebar even when scrolling, so the user can always adjust their budget instantly.
+
+MISTAKE PREVENTION GUARDRAIL:
+Do NOT hardcode these filters. They must still be derived dynamically from the specs string using the existing parsing engine. Simply change the CSS/React display state to follow the 'Important-Only' rule. Execute now.

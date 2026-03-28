@@ -1,0 +1,986 @@
+[
+  {
+    "id": 1, "name": "NVIDIA RTX 5090 Founders Edition", "slug": "rtx-5090-founders-edition",
+    "category": "GPUs", "categorySlug": "gpus",
+    "shortDescription": "The most powerful GPU ever created. 32GB GDDR7, 4nm Blackwell.",
+    "description": "The RTX 5090 Founders Edition redefines real-time rendering with 32GB GDDR7 and next-generation Blackwell architecture.",
+    "basePrice": 1999.99, "salePrice": null, "stock": 12, "sku": "AXM-RTX5090-FE-001",
+    "imageUrl": "https://picsum.photos/seed/rtx5090/800/600", "badge": "FLAGSHIP",
+    "specs": [
+      {"name": "VRAM", "value": "32GB GDDR7"}, {"name": "Architecture", "value": "Blackwell 4nm"},
+      {"name": "Interface", "value": "PCIe 5.0"}, {"name": "TDP", "value": "575W"}
+    ], "variants": [], "tags": ["gpu", "nvidia", "flagship"]
+  },
+  {
+    "id": 2, "name": "AMD Radeon RX 9900 XTX", "slug": "rx-9900-xtx",
+    "category": "GPUs", "categorySlug": "gpus",
+    "shortDescription": "AMD's ultimate Navi 48 GPU. 24GB GDDR7, unmatched rasterization.",
+    "description": "The RX 9900 XTX features 24GB GDDR7 and RDNA 4 architecture, excelling in rasterization and compute.",
+    "basePrice": 1099.99, "salePrice": 999.99, "stock": 8, "sku": "AXM-RX9900XTX-001",
+    "imageUrl": "https://picsum.photos/seed/rx9900/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "VRAM", "value": "24GB GDDR7"}, {"name": "Architecture", "value": "RDNA 4"},
+      {"name": "Interface", "value": "PCIe 5.0"}, {"name": "TDP", "value": "330W"}
+    ], "variants": [], "tags": ["gpu", "amd", "rdna4"]
+  },
+  {
+    "id": 3, "name": "Intel Core Ultra 9 285K", "slug": "core-ultra-9-285k",
+    "category": "CPUs", "categorySlug": "cpus",
+    "shortDescription": "Intel's flagship Arrow Lake CPU. 24 cores, 5.7GHz max boost.",
+    "description": "The Core Ultra 9 285K delivers elite multi-threaded performance on the LGA 1851 platform.",
+    "basePrice": 589.99, "salePrice": null, "stock": 25, "sku": "AXM-CU9285K-001",
+    "imageUrl": "https://picsum.photos/seed/cu9285k/800/600", "badge": "NEW",
+    "specs": [
+      {"name": "Cores", "value": "24 (8P+16E)"}, {"name": "Max Boost", "value": "5.7GHz"},
+      {"name": "Socket", "value": "LGA 1851"}, {"name": "TDP", "value": "125W"}
+    ], "variants": [], "tags": ["cpu", "intel", "arrowlake"]
+  },
+  {
+    "id": 4, "name": "AMD Ryzen 9 9950X", "slug": "ryzen-9-9950x",
+    "category": "CPUs", "categorySlug": "cpus",
+    "shortDescription": "16-core Zen 5 powerhouse. 5.7GHz boost, 80MB cache.",
+    "description": "The Ryzen 9 9950X is AMD's Zen 5 flagship with 16 cores and 80MB of total cache on the AM5 platform.",
+    "basePrice": 649.99, "salePrice": null, "stock": 18, "sku": "AXM-R99950X-001",
+    "imageUrl": "https://picsum.photos/seed/r99950x/800/600", "badge": null,
+    "specs": [
+      {"name": "Cores", "value": "16"}, {"name": "Max Boost", "value": "5.7GHz"},
+      {"name": "Socket", "value": "AM5"}, {"name": "TDP", "value": "170W"}
+    ], "variants": [], "tags": ["cpu", "amd", "zen5"]
+  },
+  {
+    "id": 5, "name": "ASUS ROG Maximus Z890 Apex", "slug": "rog-maximus-z890-apex",
+    "category": "Motherboards", "categorySlug": "motherboards",
+    "shortDescription": "ASUS flagship Z890 board for extreme overclocking.",
+    "description": "The ROG Maximus Z890 Apex is built for serious overclockers with 24+1 VRM and DDR5-8000+ support.",
+    "basePrice": 799.99, "salePrice": null, "stock": 4, "sku": "AXM-ROGZ890APX-001",
+    "imageUrl": "https://picsum.photos/seed/z890apex/800/600", "badge": "LIMITED",
+    "specs": [
+      {"name": "Socket", "value": "LGA 1851"}, {"name": "Chipset", "value": "Intel Z890"},
+      {"name": "Form Factor", "value": "E-ATX"}, {"name": "Memory Type", "value": "DDR5"}
+    ], "variants": [], "tags": ["motherboard", "asus", "rog", "intel"]
+  },
+  {
+    "id": 6, "name": "G.Skill Trident Z5 RGB 64GB DDR5-7200", "slug": "trident-z5-rgb-64gb-ddr5-7200",
+    "category": "Memory", "categorySlug": "memory",
+    "shortDescription": "64GB DDR5-7200 CL34 kit for demanding workloads.",
+    "description": "G.Skill's Trident Z5 RGB at DDR5-7200MHz with 64GB capacity is ideal for AI and content creation.",
+    "basePrice": 299.99, "salePrice": 259.99, "stock": 0, "sku": "AXM-TZ5RGB64-001",
+    "imageUrl": "https://picsum.photos/seed/tridentz5/800/600", "badge": "OUT OF STOCK",
+    "specs": [
+      {"name": "Capacity", "value": "64GB (2x32GB)"}, {"name": "Speed", "value": "DDR5-7200"},
+      {"name": "Type", "value": "DDR5"}, {"name": "Timings", "value": "CL34"}
+    ], "variants": [], "tags": ["ram", "ddr5", "gskill", "rgb"]
+  },
+  {
+    "id": 7, "name": "Samsung 990 Pro 4TB NVMe SSD", "slug": "samsung-990-pro-4tb",
+    "category": "Storage", "categorySlug": "storage",
+    "shortDescription": "4TB PCIe 4.0 NVMe SSD. 7,450MB/s sequential read.",
+    "description": "The Samsung 990 Pro 4TB delivers blazing PCIe 4.0 x4 NVMe performance in M.2 form factor.",
+    "basePrice": 349.99, "salePrice": null, "stock": 32, "sku": "AXM-990PRO4TB-001",
+    "imageUrl": "https://picsum.photos/seed/990pro/800/600", "badge": null,
+    "specs": [
+      {"name": "Capacity", "value": "4TB"}, {"name": "Interface", "value": "PCIe 4.0 x4"},
+      {"name": "Form Factor", "value": "M.2 2280"}, {"name": "Read Speed", "value": "7,450 MB/s"}
+    ], "variants": [], "tags": ["storage", "ssd", "nvme", "samsung"]
+  },
+  {
+    "id": 8, "name": "Corsair AX1600i Digital ATX 3.0", "slug": "corsair-ax1600i-atx3",
+    "category": "PSUs", "categorySlug": "psus",
+    "shortDescription": "1600W 80+ Titanium PSU with ATX 3.0 and 16-pin connector.",
+    "description": "The AX1600i is Corsair's flagship 80+ Titanium PSU with native ATX 3.0 support for the RTX 5090 era.",
+    "basePrice": 499.99, "salePrice": null, "stock": 3, "sku": "AXM-AX1600I-001",
+    "imageUrl": "https://picsum.photos/seed/ax1600i/800/600", "badge": null,
+    "specs": [
+      {"name": "Wattage", "value": "1600W"}, {"name": "Efficiency", "value": "80+ Titanium"},
+      {"name": "Modular", "value": "Fully Modular"}, {"name": "Interface", "value": "ATX 3.0"}
+    ], "variants": [], "tags": ["psu", "corsair", "titanium"]
+  },
+  {
+    "id": 9, "name": "NVIDIA RTX 5080 Founders Edition", "slug": "rtx-5080-fe",
+    "category": "GPUs", "categorySlug": "gpus",
+    "shortDescription": "16GB GDDR7 Blackwell GPU. The ultimate 4K gaming card.",
+    "description": "The RTX 5080 delivers flagship-class performance at a more accessible price, with 16GB GDDR7 and PCIe 5.0.",
+    "basePrice": 999.99, "salePrice": null, "stock": 6, "sku": "AXM-RTX5080-FE-001",
+    "imageUrl": "https://picsum.photos/seed/rtx5080/800/600", "badge": "NEW",
+    "specs": [
+      {"name": "VRAM", "value": "16GB GDDR7"}, {"name": "Architecture", "value": "Blackwell 4nm"},
+      {"name": "Interface", "value": "PCIe 5.0"}, {"name": "TDP", "value": "360W"}
+    ], "variants": [], "tags": ["gpu", "nvidia", "blackwell"]
+  },
+  {
+    "id": 10, "name": "NVIDIA RTX 5070 Ti", "slug": "rtx-5070-ti",
+    "category": "GPUs", "categorySlug": "gpus",
+    "shortDescription": "16GB GDDR7. The 1440p powerhouse of the Blackwell generation.",
+    "description": "The RTX 5070 Ti brings Blackwell performance to enthusiast builders with 16GB GDDR7 and DLSS 4.",
+    "basePrice": 749.99, "salePrice": null, "stock": 14, "sku": "AXM-RTX5070TI-001",
+    "imageUrl": "https://picsum.photos/seed/rtx5070ti/800/600", "badge": null,
+    "specs": [
+      {"name": "VRAM", "value": "16GB GDDR7"}, {"name": "Architecture", "value": "Blackwell 4nm"},
+      {"name": "Interface", "value": "PCIe 5.0"}, {"name": "TDP", "value": "285W"}
+    ], "variants": [], "tags": ["gpu", "nvidia"]
+  },
+  {
+    "id": 11, "name": "AMD Radeon RX 9800 XT", "slug": "rx-9800-xt",
+    "category": "GPUs", "categorySlug": "gpus",
+    "shortDescription": "16GB GDDR6. AMD's best 1440p GPU for the price.",
+    "description": "The RX 9800 XT offers exceptional 1440p gaming performance with 16GB GDDR6 and RDNA 4 efficiency.",
+    "basePrice": 549.99, "salePrice": 499.99, "stock": 22, "sku": "AXM-RX9800XT-001",
+    "imageUrl": "https://picsum.photos/seed/rx9800xt/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "VRAM", "value": "16GB GDDR6"}, {"name": "Architecture", "value": "RDNA 4"},
+      {"name": "Interface", "value": "PCIe 4.0"}, {"name": "TDP", "value": "215W"}
+    ], "variants": [], "tags": ["gpu", "amd", "rdna4"]
+  },
+  {
+    "id": 12, "name": "NVIDIA RTX 4090 Legacy Titan", "slug": "rtx-4090-legacy",
+    "category": "GPUs", "categorySlug": "gpus",
+    "shortDescription": "24GB GDDR6X. The Ada Lovelace era flagship, now discounted.",
+    "description": "The RTX 4090 remains a powerhouse for professional workloads and 8K gaming with 24GB GDDR6X.",
+    "basePrice": 1599.99, "salePrice": 1299.99, "stock": 5, "sku": "AXM-RTX4090-LTX-001",
+    "imageUrl": "https://picsum.photos/seed/rtx4090/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "VRAM", "value": "24GB GDDR6X"}, {"name": "Architecture", "value": "Ada Lovelace"},
+      {"name": "Interface", "value": "PCIe 4.0"}, {"name": "TDP", "value": "450W"}
+    ], "variants": [], "tags": ["gpu", "nvidia", "ada"]
+  },
+  {
+    "id": 13, "name": "NVIDIA RTX 5070 Standard", "slug": "rtx-5070",
+    "category": "GPUs", "categorySlug": "gpus",
+    "shortDescription": "12GB GDDR7. The sweet-spot Blackwell GPU for most gamers.",
+    "description": "The RTX 5070 delivers outstanding 1440p performance at a reasonable price with 12GB GDDR7.",
+    "basePrice": 549.99, "salePrice": null, "stock": 30, "sku": "AXM-RTX5070-001",
+    "imageUrl": "https://picsum.photos/seed/rtx5070/800/600", "badge": null,
+    "specs": [
+      {"name": "VRAM", "value": "12GB GDDR7"}, {"name": "Architecture", "value": "Blackwell 4nm"},
+      {"name": "Interface", "value": "PCIe 5.0"}, {"name": "TDP", "value": "250W"}
+    ], "variants": [], "tags": ["gpu", "nvidia"]
+  },
+  {
+    "id": 14, "name": "Intel Arc B780 Celestial", "slug": "arc-b780",
+    "category": "GPUs", "categorySlug": "gpus",
+    "shortDescription": "20GB GDDR6. Intel's Xe3 GPU with unprecedented VRAM per dollar.",
+    "description": "The Arc B780 Celestial shocks the market with 20GB GDDR6 at its price point, leveraging the Xe3 architecture.",
+    "basePrice": 399.99, "salePrice": null, "stock": 18, "sku": "AXM-ARCB780-001",
+    "imageUrl": "https://picsum.photos/seed/arcb780/800/600", "badge": "NEW",
+    "specs": [
+      {"name": "VRAM", "value": "20GB GDDR6"}, {"name": "Architecture", "value": "Xe3 Celestial"},
+      {"name": "Interface", "value": "PCIe 5.0"}, {"name": "TDP", "value": "190W"}
+    ], "variants": [], "tags": ["gpu", "intel", "arc"]
+  },
+  {
+    "id": 15, "name": "AMD Radeon RX 9700 XT", "slug": "rx-9700-xt",
+    "category": "GPUs", "categorySlug": "gpus",
+    "shortDescription": "16GB GDDR6. Exceptional 1080p and 1440p value.",
+    "description": "The RX 9700 XT brings RDNA 4 efficiency to the mid-range with 16GB GDDR6 at an aggressive price.",
+    "basePrice": 349.99, "salePrice": null, "stock": 45, "sku": "AXM-RX9700XT-001",
+    "imageUrl": "https://picsum.photos/seed/rx9700xt/800/600", "badge": null,
+    "specs": [
+      {"name": "VRAM", "value": "16GB GDDR6"}, {"name": "Architecture", "value": "RDNA 4"},
+      {"name": "Interface", "value": "PCIe 4.0"}, {"name": "TDP", "value": "180W"}
+    ], "variants": [], "tags": ["gpu", "amd"]
+  },
+  {
+    "id": 16, "name": "NVIDIA RTX 5060 Ti OC", "slug": "rtx-5060-ti",
+    "category": "GPUs", "categorySlug": "gpus",
+    "shortDescription": "8GB GDDR7. Entry Blackwell for budget 1080p builders.",
+    "description": "The RTX 5060 Ti brings Blackwell efficiency to budget gaming with 8GB GDDR7 and AI-accelerated rendering.",
+    "basePrice": 299.99, "salePrice": null, "stock": 60, "sku": "AXM-RTX5060TI-001",
+    "imageUrl": "https://picsum.photos/seed/rtx5060ti/800/600", "badge": null,
+    "specs": [
+      {"name": "VRAM", "value": "8GB GDDR7"}, {"name": "Architecture", "value": "Blackwell 4nm"},
+      {"name": "Interface", "value": "PCIe 5.0"}, {"name": "TDP", "value": "165W"}
+    ], "variants": [], "tags": ["gpu", "nvidia"]
+  },
+  {
+    "id": 17, "name": "AMD Ryzen 7 9800X3D", "slug": "ryzen-7-9800x3d",
+    "category": "CPUs", "categorySlug": "cpus",
+    "shortDescription": "The world's best gaming CPU. 8 cores, 5.0GHz, 96MB 3D V-Cache.",
+    "description": "The Ryzen 7 9800X3D dominates gaming with 96MB of stacked 3D V-Cache and Zen 5 architecture on AM5.",
+    "basePrice": 479.99, "salePrice": null, "stock": 9, "sku": "AXM-R79800X3D-001",
+    "imageUrl": "https://picsum.photos/seed/9800x3d/800/600", "badge": "BEST SELLER",
+    "specs": [
+      {"name": "Cores", "value": "8"}, {"name": "Max Boost", "value": "5.0GHz"},
+      {"name": "Socket", "value": "AM5"}, {"name": "TDP", "value": "120W"}
+    ], "variants": [], "tags": ["cpu", "amd", "zen5", "3dvcache"]
+  },
+  {
+    "id": 18, "name": "Intel Core Ultra 7 265K", "slug": "core-ultra-7-265k",
+    "category": "CPUs", "categorySlug": "cpus",
+    "shortDescription": "20 cores, 5.5GHz. Arrow Lake for enthusiast builders.",
+    "description": "The Core Ultra 7 265K brings 20 cores of Arrow Lake performance to the LGA 1851 platform at a competitive price.",
+    "basePrice": 389.99, "salePrice": null, "stock": 20, "sku": "AXM-CU7265K-001",
+    "imageUrl": "https://picsum.photos/seed/cu7265k/800/600", "badge": null,
+    "specs": [
+      {"name": "Cores", "value": "20 (8P+12E)"}, {"name": "Max Boost", "value": "5.5GHz"},
+      {"name": "Socket", "value": "LGA 1851"}, {"name": "TDP", "value": "125W"}
+    ], "variants": [], "tags": ["cpu", "intel", "arrowlake"]
+  },
+  {
+    "id": 19, "name": "AMD Ryzen 5 9600X", "slug": "ryzen-5-9600x",
+    "category": "CPUs", "categorySlug": "cpus",
+    "shortDescription": "6-core Zen 5 for mainstream gaming. 5.4GHz, AM5.",
+    "description": "The Ryzen 5 9600X is the go-to choice for budget-conscious builders who want Zen 5 performance on AM5.",
+    "basePrice": 249.99, "salePrice": 219.99, "stock": 50, "sku": "AXM-R59600X-001",
+    "imageUrl": "https://picsum.photos/seed/9600x/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "Cores", "value": "6"}, {"name": "Max Boost", "value": "5.4GHz"},
+      {"name": "Socket", "value": "AM5"}, {"name": "TDP", "value": "65W"}
+    ], "variants": [], "tags": ["cpu", "amd", "zen5"]
+  },
+  {
+    "id": 20, "name": "Intel Core Ultra 5 245K", "slug": "core-ultra-5-245k",
+    "category": "CPUs", "categorySlug": "cpus",
+    "shortDescription": "14 cores, 5.2GHz. Arrow Lake for value-focused builders.",
+    "description": "The Core Ultra 5 245K is the entry point into Intel's Arrow Lake ecosystem with strong single-core performance.",
+    "basePrice": 249.99, "salePrice": null, "stock": 35, "sku": "AXM-CU5245K-001",
+    "imageUrl": "https://picsum.photos/seed/cu5245k/800/600", "badge": null,
+    "specs": [
+      {"name": "Cores", "value": "14 (6P+8E)"}, {"name": "Max Boost", "value": "5.2GHz"},
+      {"name": "Socket", "value": "LGA 1851"}, {"name": "TDP", "value": "125W"}
+    ], "variants": [], "tags": ["cpu", "intel"]
+  },
+  {
+    "id": 21, "name": "AMD Ryzen 9 9900X", "slug": "ryzen-9-9900x",
+    "category": "CPUs", "categorySlug": "cpus",
+    "shortDescription": "12-core Zen 5. The creator's powerhouse for AM5.",
+    "description": "The Ryzen 9 9900X delivers 12 cores of Zen 5 performance, ideal for 3D rendering and content creation on AM5.",
+    "basePrice": 449.99, "salePrice": null, "stock": 14, "sku": "AXM-R99900X-001",
+    "imageUrl": "https://picsum.photos/seed/9900x/800/600", "badge": null,
+    "specs": [
+      {"name": "Cores", "value": "12"}, {"name": "Max Boost", "value": "5.6GHz"},
+      {"name": "Socket", "value": "AM5"}, {"name": "TDP", "value": "120W"}
+    ], "variants": [], "tags": ["cpu", "amd", "zen5"]
+  },
+  {
+    "id": 22, "name": "Intel Core i9-14900KS Legacy", "slug": "core-i9-14900ks",
+    "category": "CPUs", "categorySlug": "cpus",
+    "shortDescription": "24 cores, 6.2GHz. Raptor Lake Refresh flagship.",
+    "description": "The i9-14900KS is Intel's previous-gen flagship offering 6.2GHz all-core boost on the LGA 1700 platform.",
+    "basePrice": 349.99, "salePrice": 299.99, "stock": 8, "sku": "AXM-I914900KS-001",
+    "imageUrl": "https://picsum.photos/seed/14900ks/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "Cores", "value": "24 (8P+16E)"}, {"name": "Max Boost", "value": "6.2GHz"},
+      {"name": "Socket", "value": "LGA 1700"}, {"name": "TDP", "value": "125W"}
+    ], "variants": [], "tags": ["cpu", "intel", "raptlake"]
+  },
+  {
+    "id": 23, "name": "MSI MEG Z890 ACE", "slug": "meg-z890-ace",
+    "category": "Motherboards", "categorySlug": "motherboards",
+    "shortDescription": "MSI's flagship Z890 board. Extreme VRM, Wi-Fi 7, DDR5.",
+    "description": "The MEG Z890 ACE is MSI's premier Arrow Lake board with a 20+1+1 VRM and full PCIe 5.0 connectivity.",
+    "basePrice": 649.99, "salePrice": null, "stock": 7, "sku": "AXM-MEGZ890ACE-001",
+    "imageUrl": "https://picsum.photos/seed/z890ace/800/600", "badge": "NEW",
+    "specs": [
+      {"name": "Socket", "value": "LGA 1851"}, {"name": "Chipset", "value": "Intel Z890"},
+      {"name": "Form Factor", "value": "ATX"}, {"name": "Memory Type", "value": "DDR5"}
+    ], "variants": [], "tags": ["motherboard", "msi", "intel"]
+  },
+  {
+    "id": 24, "name": "Gigabyte Z890 Aorus Master", "slug": "z890-aorus-master",
+    "category": "Motherboards", "categorySlug": "motherboards",
+    "shortDescription": "Gigabyte's flagship Z890 board with DDR5-9600+ OC.",
+    "description": "The Z890 Aorus Master pushes Arrow Lake to its limits with a 22+1+2 VRM and DDR5-9600+ OC support.",
+    "basePrice": 599.99, "salePrice": null, "stock": 5, "sku": "AXM-Z890AMASTER-001",
+    "imageUrl": "https://picsum.photos/seed/z890aorus/800/600", "badge": null,
+    "specs": [
+      {"name": "Socket", "value": "LGA 1851"}, {"name": "Chipset", "value": "Intel Z890"},
+      {"name": "Form Factor", "value": "ATX"}, {"name": "Memory Type", "value": "DDR5"}
+    ], "variants": [], "tags": ["motherboard", "gigabyte", "intel"]
+  },
+  {
+    "id": 25, "name": "ASUS ProArt B860-Creator WiFi", "slug": "proart-b860-creator",
+    "category": "Motherboards", "categorySlug": "motherboards",
+    "shortDescription": "Content creator Z890-lite with Thunderbolt 4 and 10GbE.",
+    "description": "The ProArt B860 Creator targets creative professionals with Thunderbolt 4, 10GbE LAN and a clean aesthetic.",
+    "basePrice": 299.99, "salePrice": null, "stock": 12, "sku": "AXM-PROARTB860-001",
+    "imageUrl": "https://picsum.photos/seed/proartb860/800/600", "badge": null,
+    "specs": [
+      {"name": "Socket", "value": "LGA 1851"}, {"name": "Chipset", "value": "Intel B860"},
+      {"name": "Form Factor", "value": "ATX"}, {"name": "Memory Type", "value": "DDR5"}
+    ], "variants": [], "tags": ["motherboard", "asus", "creator"]
+  },
+  {
+    "id": 26, "name": "MSI MAG X870E Tomahawk WiFi", "slug": "mag-x870e-tomahawk",
+    "category": "Motherboards", "categorySlug": "motherboards",
+    "shortDescription": "MSI X870E flagship for AM5. DDR5, PCIe 5.0, Wi-Fi 7.",
+    "description": "The MAG X870E Tomahawk WiFi delivers full PCIe 5.0 M.2 and GPU slots on the AM5 platform with DDR5 support.",
+    "basePrice": 299.99, "salePrice": null, "stock": 16, "sku": "AXM-MAGX870E-001",
+    "imageUrl": "https://picsum.photos/seed/x870etomahawk/800/600", "badge": "NEW",
+    "specs": [
+      {"name": "Socket", "value": "AM5"}, {"name": "Chipset", "value": "AMD X870E"},
+      {"name": "Form Factor", "value": "ATX"}, {"name": "Memory Type", "value": "DDR5"}
+    ], "variants": [], "tags": ["motherboard", "msi", "amd"]
+  },
+  {
+    "id": 27, "name": "Gigabyte B650 Aorus Elite AX", "slug": "b650-aorus-elite-ax",
+    "category": "Motherboards", "categorySlug": "motherboards",
+    "shortDescription": "Value AM5 board with PCIe 5.0 NVMe and Wi-Fi 6E.",
+    "description": "The B650 Aorus Elite AX is the go-to mid-range AM5 motherboard with great features at an accessible price.",
+    "basePrice": 199.99, "salePrice": 179.99, "stock": 28, "sku": "AXM-B650AELAX-001",
+    "imageUrl": "https://picsum.photos/seed/b650elite/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "Socket", "value": "AM5"}, {"name": "Chipset", "value": "AMD B650"},
+      {"name": "Form Factor", "value": "ATX"}, {"name": "Memory Type", "value": "DDR5"}
+    ], "variants": [], "tags": ["motherboard", "gigabyte", "amd"]
+  },
+  {
+    "id": 28, "name": "ASUS TUF Gaming X870-Plus WiFi", "slug": "tuf-x870-plus-wifi",
+    "category": "Motherboards", "categorySlug": "motherboards",
+    "shortDescription": "Rugged X870 board for AM5 builds under $250.",
+    "description": "The TUF Gaming X870-Plus combines military-grade durability with solid X870 overclocking for AM5 builders.",
+    "basePrice": 249.99, "salePrice": null, "stock": 20, "sku": "AXM-TUFX870P-001",
+    "imageUrl": "https://picsum.photos/seed/tufx870/800/600", "badge": null,
+    "specs": [
+      {"name": "Socket", "value": "AM5"}, {"name": "Chipset", "value": "AMD X870"},
+      {"name": "Form Factor", "value": "ATX"}, {"name": "Memory Type", "value": "DDR5"}
+    ], "variants": [], "tags": ["motherboard", "asus", "amd"]
+  },
+  {
+    "id": 29, "name": "ASRock Z890 Taichi OC Formula", "slug": "z890-taichi-oc",
+    "category": "Motherboards", "categorySlug": "motherboards",
+    "shortDescription": "ASRock's extreme overclocking Z890 board with 28+2+1 VRM.",
+    "description": "The Z890 Taichi OC Formula is built for world-record overclocking with its extreme power delivery system.",
+    "basePrice": 699.99, "salePrice": null, "stock": 3, "sku": "AXM-Z890TAICHI-001",
+    "imageUrl": "https://picsum.photos/seed/z890taichi/800/600", "badge": "FLAGSHIP",
+    "specs": [
+      {"name": "Socket", "value": "LGA 1851"}, {"name": "Chipset", "value": "Intel Z890"},
+      {"name": "Form Factor", "value": "E-ATX"}, {"name": "Memory Type", "value": "DDR5"}
+    ], "variants": [], "tags": ["motherboard", "asrock", "intel", "overclocking"]
+  },
+  {
+    "id": 30, "name": "Corsair Dominator Platinum RGB 64GB DDR5-7600", "slug": "dominator-plat-64gb-ddr5-7600",
+    "category": "Memory", "categorySlug": "memory",
+    "shortDescription": "64GB DDR5-7600 kit with Corsair's signature Dominator aesthetic.",
+    "description": "Corsair's Dominator Platinum RGB combines extreme DDR5-7600 speed with stunning RGB illumination.",
+    "basePrice": 329.99, "salePrice": null, "stock": 8, "sku": "AXM-CDOM64D5-001",
+    "imageUrl": "https://picsum.photos/seed/dominator64/800/600", "badge": null,
+    "specs": [
+      {"name": "Capacity", "value": "64GB (2x32GB)"}, {"name": "Speed", "value": "DDR5-7600"},
+      {"name": "Type", "value": "DDR5"}, {"name": "Timings", "value": "CL36"}
+    ], "variants": [], "tags": ["ram", "ddr5", "corsair", "rgb"]
+  },
+  {
+    "id": 31, "name": "Kingston Fury Beast 32GB DDR5-6000", "slug": "fury-beast-32gb-ddr5-6000",
+    "category": "Memory", "categorySlug": "memory",
+    "shortDescription": "32GB DDR5-6000 at an aggressive price. AMD EXPO + Intel XMP 3.0.",
+    "description": "Kingston Fury Beast DDR5-6000 offers excellent performance with both AMD EXPO and Intel XMP 3.0 support.",
+    "basePrice": 99.99, "salePrice": 89.99, "stock": 55, "sku": "AXM-KFBEAST32-001",
+    "imageUrl": "https://picsum.photos/seed/furybeast32/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "Capacity", "value": "32GB (2x16GB)"}, {"name": "Speed", "value": "DDR5-6000"},
+      {"name": "Type", "value": "DDR5"}, {"name": "Timings", "value": "CL30"}
+    ], "variants": [], "tags": ["ram", "ddr5", "kingston"]
+  },
+  {
+    "id": 32, "name": "G.Skill Ripjaws S5 64GB DDR5-6400", "slug": "ripjaws-s5-64gb-ddr5-6400",
+    "category": "Memory", "categorySlug": "memory",
+    "shortDescription": "Low-profile 64GB DDR5-6400 for tight clearance builds.",
+    "description": "The Ripjaws S5 offers 64GB of high-speed DDR5-6400 in a compact, cooler-friendly low-profile design.",
+    "basePrice": 189.99, "salePrice": null, "stock": 18, "sku": "AXM-GRJAWS64-001",
+    "imageUrl": "https://picsum.photos/seed/ripjaws64/800/600", "badge": null,
+    "specs": [
+      {"name": "Capacity", "value": "64GB (2x32GB)"}, {"name": "Speed", "value": "DDR5-6400"},
+      {"name": "Type", "value": "DDR5"}, {"name": "Timings", "value": "CL32"}
+    ], "variants": [], "tags": ["ram", "ddr5", "gskill"]
+  },
+  {
+    "id": 33, "name": "Corsair Vengeance DDR5 32GB 5600MHz", "slug": "vengeance-ddr5-32gb-5600",
+    "category": "Memory", "categorySlug": "memory",
+    "shortDescription": "32GB DDR5-5600. The baseline DDR5 kit for most builders.",
+    "description": "Corsair Vengeance DDR5-5600 provides solid out-of-box XMP performance for mainstream builds.",
+    "basePrice": 74.99, "salePrice": null, "stock": 80, "sku": "AXM-CVENG32D5-001",
+    "imageUrl": "https://picsum.photos/seed/vengeance32/800/600", "badge": null,
+    "specs": [
+      {"name": "Capacity", "value": "32GB (2x16GB)"}, {"name": "Speed", "value": "DDR5-5600"},
+      {"name": "Type", "value": "DDR5"}, {"name": "Timings", "value": "CL36"}
+    ], "variants": [], "tags": ["ram", "ddr5", "corsair"]
+  },
+  {
+    "id": 34, "name": "TeamGroup T-Force Delta RGB 32GB DDR5-6000", "slug": "tforce-delta-32gb-ddr5",
+    "category": "Memory", "categorySlug": "memory",
+    "shortDescription": "32GB DDR5-6000 RGB with a unique mirror-finish heatspreader.",
+    "description": "T-Force Delta RGB combines striking aesthetics with DDR5-6000 performance at a competitive price point.",
+    "basePrice": 109.99, "salePrice": null, "stock": 30, "sku": "AXM-TFDELTA32-001",
+    "imageUrl": "https://picsum.photos/seed/tfdelta32/800/600", "badge": null,
+    "specs": [
+      {"name": "Capacity", "value": "32GB (2x16GB)"}, {"name": "Speed", "value": "DDR5-6000"},
+      {"name": "Type", "value": "DDR5"}, {"name": "Timings", "value": "CL30"}
+    ], "variants": [], "tags": ["ram", "ddr5", "teamgroup", "rgb"]
+  },
+  {
+    "id": 35, "name": "G.Skill Trident Z5 RGB 32GB DDR5-8000", "slug": "trident-z5-32gb-ddr5-8000",
+    "category": "Memory", "categorySlug": "memory",
+    "shortDescription": "32GB DDR5-8000. The absolute performance ceiling for 2x16 kits.",
+    "description": "G.Skill's DDR5-8000 kit pushes the boundaries of what DDR5 can achieve for extreme overclockers.",
+    "basePrice": 229.99, "salePrice": null, "stock": 4, "sku": "AXM-GTZ5RGB32-8K-001",
+    "imageUrl": "https://picsum.photos/seed/tz58000/800/600", "badge": "EXTREME",
+    "specs": [
+      {"name": "Capacity", "value": "32GB (2x16GB)"}, {"name": "Speed", "value": "DDR5-8000"},
+      {"name": "Type", "value": "DDR5"}, {"name": "Timings", "value": "CL38"}
+    ], "variants": [], "tags": ["ram", "ddr5", "gskill", "rgb", "extreme"]
+  },
+  {
+    "id": 36, "name": "WD Black SN850X 4TB NVMe", "slug": "wd-black-sn850x-4tb",
+    "category": "Storage", "categorySlug": "storage",
+    "shortDescription": "4TB PCIe 4.0 NVMe with Game Mode 2.0 for PS5 and PC.",
+    "description": "The WD Black SN850X 4TB with Game Mode 2.0 is tuned for gaming with predictive loading and PCIe 4.0 speeds.",
+    "basePrice": 329.99, "salePrice": null, "stock": 20, "sku": "AXM-WDSN850X4T-001",
+    "imageUrl": "https://picsum.photos/seed/sn850x4/800/600", "badge": null,
+    "specs": [
+      {"name": "Capacity", "value": "4TB"}, {"name": "Interface", "value": "PCIe 4.0 x4"},
+      {"name": "Form Factor", "value": "M.2 2280"}, {"name": "Read Speed", "value": "7,300 MB/s"}
+    ], "variants": [], "tags": ["storage", "ssd", "nvme", "wd"]
+  },
+  {
+    "id": 37, "name": "Crucial T705 2TB PCIe 5.0 NVMe", "slug": "crucial-t705-2tb-pcie5",
+    "category": "Storage", "categorySlug": "storage",
+    "shortDescription": "2TB PCIe 5.0 x4 NVMe. Up to 14,500 MB/s reads.",
+    "description": "The Crucial T705 is one of the fastest consumer SSDs available, leveraging PCIe 5.0 to hit 14,500 MB/s reads.",
+    "basePrice": 279.99, "salePrice": null, "stock": 12, "sku": "AXM-CT7052TB-001",
+    "imageUrl": "https://picsum.photos/seed/t705/800/600", "badge": "EXTREME",
+    "specs": [
+      {"name": "Capacity", "value": "2TB"}, {"name": "Interface", "value": "PCIe 5.0 x4"},
+      {"name": "Form Factor", "value": "M.2 2280"}, {"name": "Read Speed", "value": "14,500 MB/s"}
+    ], "variants": [], "tags": ["storage", "ssd", "nvme", "crucial", "pcie5"]
+  },
+  {
+    "id": 38, "name": "Seagate FireCuda 530 4TB NVMe", "slug": "firecuda-530-4tb",
+    "category": "Storage", "categorySlug": "storage",
+    "shortDescription": "4TB PCIe 4.0 NVMe with heatsink. 7,300 MB/s reads.",
+    "description": "The FireCuda 530 4TB delivers sustained high performance with an integrated heatsink for thermal management.",
+    "basePrice": 299.99, "salePrice": 269.99, "stock": 15, "sku": "AXM-FC5304TB-001",
+    "imageUrl": "https://picsum.photos/seed/fc530/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "Capacity", "value": "4TB"}, {"name": "Interface", "value": "PCIe 4.0 x4"},
+      {"name": "Form Factor", "value": "M.2 2280"}, {"name": "Read Speed", "value": "7,300 MB/s"}
+    ], "variants": [], "tags": ["storage", "ssd", "nvme", "seagate"]
+  },
+  {
+    "id": 39, "name": "Samsung 990 Pro 2TB NVMe", "slug": "samsung-990-pro-2tb",
+    "category": "Storage", "categorySlug": "storage",
+    "shortDescription": "2TB PCIe 4.0 NVMe. Samsung's best balance of speed and price.",
+    "description": "The Samsung 990 Pro 2TB is the sweet-spot of the 990 Pro lineup, delivering great speeds in a reliable package.",
+    "basePrice": 179.99, "salePrice": null, "stock": 42, "sku": "AXM-990PRO2TB-001",
+    "imageUrl": "https://picsum.photos/seed/990pro2/800/600", "badge": null,
+    "specs": [
+      {"name": "Capacity", "value": "2TB"}, {"name": "Interface", "value": "PCIe 4.0 x4"},
+      {"name": "Form Factor", "value": "M.2 2280"}, {"name": "Read Speed", "value": "7,450 MB/s"}
+    ], "variants": [], "tags": ["storage", "ssd", "nvme", "samsung"]
+  },
+  {
+    "id": 40, "name": "WD Black SN770 1TB NVMe", "slug": "wd-black-sn770-1tb",
+    "category": "Storage", "categorySlug": "storage",
+    "shortDescription": "1TB PCIe 4.0 NVMe. Budget-friendly WD Black performance.",
+    "description": "The WD Black SN770 1TB is an excellent value PCIe 4.0 NVMe SSD for budget gaming builds.",
+    "basePrice": 79.99, "salePrice": null, "stock": 90, "sku": "AXM-WDSN7701T-001",
+    "imageUrl": "https://picsum.photos/seed/sn770/800/600", "badge": null,
+    "specs": [
+      {"name": "Capacity", "value": "1TB"}, {"name": "Interface", "value": "PCIe 4.0 x4"},
+      {"name": "Form Factor", "value": "M.2 2280"}, {"name": "Read Speed", "value": "5,150 MB/s"}
+    ], "variants": [], "tags": ["storage", "ssd", "nvme", "wd"]
+  },
+  {
+    "id": 41, "name": "Kingston Fury Renegade 2TB PCIe 4.0", "slug": "fury-renegade-2tb",
+    "category": "Storage", "categorySlug": "storage",
+    "shortDescription": "2TB PCIe 4.0 NVMe with heatsink. 7,300 MB/s reads.",
+    "description": "The Fury Renegade 2TB features PCIe 4.0 x4 speeds with an eye-catching graphene + aluminum heatsink.",
+    "basePrice": 149.99, "salePrice": null, "stock": 25, "sku": "AXM-KFREG2T-001",
+    "imageUrl": "https://picsum.photos/seed/furyrenegade/800/600", "badge": null,
+    "specs": [
+      {"name": "Capacity", "value": "2TB"}, {"name": "Interface", "value": "PCIe 4.0 x4"},
+      {"name": "Form Factor", "value": "M.2 2280"}, {"name": "Read Speed", "value": "7,300 MB/s"}
+    ], "variants": [], "tags": ["storage", "ssd", "nvme", "kingston"]
+  },
+  {
+    "id": 42, "name": "Corsair MP600 Pro XT 4TB PCIe 4.0", "slug": "mp600-pro-xt-4tb",
+    "category": "Storage", "categorySlug": "storage",
+    "shortDescription": "4TB PCIe 4.0 NVMe with aluminum heatsink. For thermal-heavy builds.",
+    "description": "The MP600 Pro XT 4TB uses a full-copper heatsink for sustained throughput in extended workloads.",
+    "basePrice": 319.99, "salePrice": null, "stock": 10, "sku": "AXM-CMP600XT4T-001",
+    "imageUrl": "https://picsum.photos/seed/mp600/800/600", "badge": null,
+    "specs": [
+      {"name": "Capacity", "value": "4TB"}, {"name": "Interface", "value": "PCIe 4.0 x4"},
+      {"name": "Form Factor", "value": "M.2 2280"}, {"name": "Read Speed", "value": "7,100 MB/s"}
+    ], "variants": [], "tags": ["storage", "ssd", "nvme", "corsair"]
+  },
+  {
+    "id": 43, "name": "Seasonic PRIME TX-1000W Titanium", "slug": "seasonic-prime-tx-1000w",
+    "category": "PSUs", "categorySlug": "psus",
+    "shortDescription": "1000W 80+ Titanium. Seasonic's legendary zero-RPM fanless mode.",
+    "description": "The PRIME TX-1000W is Seasonic's elite offering with 80+ Titanium efficiency and fanless operation at low loads.",
+    "basePrice": 279.99, "salePrice": null, "stock": 10, "sku": "AXM-SSTX1000-001",
+    "imageUrl": "https://picsum.photos/seed/primetx1000/800/600", "badge": null,
+    "specs": [
+      {"name": "Wattage", "value": "1000W"}, {"name": "Efficiency", "value": "80+ Titanium"},
+      {"name": "Modular", "value": "Fully Modular"}, {"name": "Interface", "value": "ATX 3.0"}
+    ], "variants": [], "tags": ["psu", "seasonic", "titanium"]
+  },
+  {
+    "id": 44, "name": "EVGA SuperNOVA 850W G7 Gold", "slug": "evga-supernova-850g7",
+    "category": "PSUs", "categorySlug": "psus",
+    "shortDescription": "850W 80+ Gold. EVGA's reliable G7 platform, now with PCIe 5.0.",
+    "description": "The SuperNOVA 850W G7 brings EVGA's trusted quality to the ATX 3.0 era with excellent voltage regulation.",
+    "basePrice": 149.99, "salePrice": 129.99, "stock": 18, "sku": "AXM-EVGAG7850-001",
+    "imageUrl": "https://picsum.photos/seed/supernova850/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "Wattage", "value": "850W"}, {"name": "Efficiency", "value": "80+ Gold"},
+      {"name": "Modular", "value": "Fully Modular"}, {"name": "Interface", "value": "ATX 3.0"}
+    ], "variants": [], "tags": ["psu", "evga", "gold"]
+  },
+  {
+    "id": 45, "name": "Corsair RM1000x Gold Modular", "slug": "corsair-rm1000x",
+    "category": "PSUs", "categorySlug": "psus",
+    "shortDescription": "1000W 80+ Gold. Ultra-quiet operation with semi-passive fan.",
+    "description": "The RM1000x operates in fanless mode under 50% load, delivering whisper-quiet power with 1000W Gold efficiency.",
+    "basePrice": 189.99, "salePrice": null, "stock": 22, "sku": "AXM-CRM1000X-001",
+    "imageUrl": "https://picsum.photos/seed/rm1000x/800/600", "badge": null,
+    "specs": [
+      {"name": "Wattage", "value": "1000W"}, {"name": "Efficiency", "value": "80+ Gold"},
+      {"name": "Modular", "value": "Fully Modular"}, {"name": "Interface", "value": "ATX 3.0"}
+    ], "variants": [], "tags": ["psu", "corsair", "gold"]
+  },
+  {
+    "id": 46, "name": "be quiet! Dark Power Pro 13 1000W", "slug": "darkpower-pro13-1000w",
+    "category": "PSUs", "categorySlug": "psus",
+    "shortDescription": "1000W 80+ Titanium. Ultra-silent with virtually no ripple noise.",
+    "description": "The Dark Power Pro 13 is be quiet!'s reference PSU, achieving 80+ Titanium efficiency with a nearly silent fan.",
+    "basePrice": 259.99, "salePrice": null, "stock": 8, "sku": "AXM-BQDPP13-001",
+    "imageUrl": "https://picsum.photos/seed/darkpowerpro/800/600", "badge": null,
+    "specs": [
+      {"name": "Wattage", "value": "1000W"}, {"name": "Efficiency", "value": "80+ Titanium"},
+      {"name": "Modular", "value": "Fully Modular"}, {"name": "Interface", "value": "ATX 3.0"}
+    ], "variants": [], "tags": ["psu", "bequiet", "titanium"]
+  },
+  {
+    "id": 47, "name": "Cooler Master V850 Gold i", "slug": "cm-v850-gold-i",
+    "category": "PSUs", "categorySlug": "psus",
+    "shortDescription": "850W 80+ Gold. Intelligent fan control with RGB ring.",
+    "description": "The V850 Gold i features a Cybenetics-certified 80+ Gold rating and an addressable RGB fan ring.",
+    "basePrice": 129.99, "salePrice": null, "stock": 28, "sku": "AXM-CMV850GI-001",
+    "imageUrl": "https://picsum.photos/seed/v850gold/800/600", "badge": null,
+    "specs": [
+      {"name": "Wattage", "value": "850W"}, {"name": "Efficiency", "value": "80+ Gold"},
+      {"name": "Modular", "value": "Fully Modular"}, {"name": "Interface", "value": "ATX 3.0"}
+    ], "variants": [], "tags": ["psu", "coolermaster", "gold"]
+  },
+  {
+    "id": 48, "name": "Thermaltake Toughpower GF3 750W Gold", "slug": "toughpower-gf3-750w",
+    "category": "PSUs", "categorySlug": "psus",
+    "shortDescription": "750W 80+ Gold. ATX 3.0 ready with PCIe 5.0 12VHPWR.",
+    "description": "The Toughpower GF3 750W offers ATX 3.0 compliance with a native 12VHPWR connector at a budget-friendly price.",
+    "basePrice": 99.99, "salePrice": null, "stock": 40, "sku": "AXM-TTGF3750-001",
+    "imageUrl": "https://picsum.photos/seed/gf3750/800/600", "badge": null,
+    "specs": [
+      {"name": "Wattage", "value": "750W"}, {"name": "Efficiency", "value": "80+ Gold"},
+      {"name": "Modular", "value": "Fully Modular"}, {"name": "Interface", "value": "ATX 3.0"}
+    ], "variants": [], "tags": ["psu", "thermaltake", "gold"]
+  },
+  {
+    "id": 49, "name": "NZXT Kraken Elite 360 RGB", "slug": "kraken-elite-360",
+    "category": "Cooling", "categorySlug": "cooling",
+    "shortDescription": "360mm AIO with 2.36\" LCD pump head and 3x120mm RGB fans.",
+    "description": "The Kraken Elite 360 features an LCD display on the pump head showing temps, GIFs, or custom images.",
+    "basePrice": 249.99, "salePrice": null, "stock": 14, "sku": "AXM-KRAKENE360-001",
+    "imageUrl": "https://picsum.photos/seed/krakene360/800/600", "badge": "NEW",
+    "specs": [
+      {"name": "Type", "value": "AIO Liquid"}, {"name": "Radiator Size", "value": "360mm"},
+      {"name": "Fan Size", "value": "3x 120mm"}, {"name": "TDP Support", "value": "350W+"}
+    ], "variants": [], "tags": ["cooling", "aio", "nzxt", "rgb", "lcd"]
+  },
+  {
+    "id": 50, "name": "Corsair iCUE H150i Elite Capellix XT", "slug": "h150i-elite-capellix-xt",
+    "category": "Cooling", "categorySlug": "cooling",
+    "shortDescription": "360mm AIO with Capellix RGB pump head and 3x AF120 Elite fans.",
+    "description": "The H150i Elite Capellix XT uses Corsair's Capellix LEDs and AF120 Elite fans for exceptional cooling and lighting.",
+    "basePrice": 199.99, "salePrice": 179.99, "stock": 10, "sku": "AXM-CH150IEXT-001",
+    "imageUrl": "https://picsum.photos/seed/h150i/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "Type", "value": "AIO Liquid"}, {"name": "Radiator Size", "value": "360mm"},
+      {"name": "Fan Size", "value": "3x 120mm"}, {"name": "TDP Support", "value": "350W+"}
+    ], "variants": [], "tags": ["cooling", "aio", "corsair", "rgb"]
+  },
+  {
+    "id": 51, "name": "be quiet! Pure Loop 2 FX 280mm", "slug": "pure-loop-2-fx-280",
+    "category": "Cooling", "categorySlug": "cooling",
+    "shortDescription": "280mm AIO with Pure Wings 3 fans and ARGB pump cap.",
+    "description": "The Pure Loop 2 FX 280mm combines be quiet! silence engineering with addressable RGB and solid cooling performance.",
+    "basePrice": 129.99, "salePrice": null, "stock": 18, "sku": "AXM-BQPL2FX280-001",
+    "imageUrl": "https://picsum.photos/seed/pureloop280/800/600", "badge": null,
+    "specs": [
+      {"name": "Type", "value": "AIO Liquid"}, {"name": "Radiator Size", "value": "280mm"},
+      {"name": "Fan Size", "value": "2x 140mm"}, {"name": "TDP Support", "value": "280W+"}
+    ], "variants": [], "tags": ["cooling", "aio", "bequiet"]
+  },
+  {
+    "id": 52, "name": "Arctic Liquid Freezer III 240", "slug": "arctic-lf3-240",
+    "category": "Cooling", "categorySlug": "cooling",
+    "shortDescription": "240mm AIO with integrated VRM fan. Exceptional price-performance.",
+    "description": "Arctic's Liquid Freezer III 240 includes an integrated VRM fan on the pump head for total platform cooling.",
+    "basePrice": 89.99, "salePrice": null, "stock": 32, "sku": "AXM-ARCLF3240-001",
+    "imageUrl": "https://picsum.photos/seed/lf3240/800/600", "badge": "VALUE",
+    "specs": [
+      {"name": "Type", "value": "AIO Liquid"}, {"name": "Radiator Size", "value": "240mm"},
+      {"name": "Fan Size", "value": "2x 120mm"}, {"name": "TDP Support", "value": "250W+"}
+    ], "variants": [], "tags": ["cooling", "aio", "arctic"]
+  },
+  {
+    "id": 53, "name": "DeepCool LT720 360mm AIO", "slug": "deepcool-lt720-360",
+    "category": "Cooling", "categorySlug": "cooling",
+    "shortDescription": "360mm AIO with infinity mirror pump cap and 120mm ARGB fans.",
+    "description": "The DeepCool LT720 delivers high-performance 360mm cooling with a striking infinity mirror aesthetic.",
+    "basePrice": 149.99, "salePrice": null, "stock": 12, "sku": "AXM-DCLT720-001",
+    "imageUrl": "https://picsum.photos/seed/lt720/800/600", "badge": null,
+    "specs": [
+      {"name": "Type", "value": "AIO Liquid"}, {"name": "Radiator Size", "value": "360mm"},
+      {"name": "Fan Size", "value": "3x 120mm"}, {"name": "TDP Support", "value": "350W+"}
+    ], "variants": [], "tags": ["cooling", "aio", "deepcool", "rgb"]
+  },
+  {
+    "id": 54, "name": "Noctua NH-D15 G2 LBC", "slug": "noctua-nhd15-g2",
+    "category": "Cooling", "categorySlug": "cooling",
+    "shortDescription": "Dual-tower air cooler with 2x NF-A15 fans. The pinnacle of air cooling.",
+    "description": "The NH-D15 G2 LBC is Noctua's next-generation flagship air cooler delivering premium thermal performance.",
+    "basePrice": 119.99, "salePrice": null, "stock": 20, "sku": "AXM-NOCTUHD15G2-001",
+    "imageUrl": "https://picsum.photos/seed/nhd15/800/600", "badge": "BEST AIR",
+    "specs": [
+      {"name": "Type", "value": "Air Cooler"}, {"name": "Radiator Size", "value": "N/A"},
+      {"name": "Fan Size", "value": "2x 150mm"}, {"name": "TDP Support", "value": "320W+"}
+    ], "variants": [], "tags": ["cooling", "air", "noctua"]
+  },
+  {
+    "id": 55, "name": "be quiet! Dark Rock Pro 5", "slug": "dark-rock-pro-5",
+    "category": "Cooling", "categorySlug": "cooling",
+    "shortDescription": "Dual-tower air cooler with 250W TDP support. Near-silent.",
+    "description": "The Dark Rock Pro 5 uses two Silent Wings 4 fans and a blacked-out aluminum design for silent high-performance cooling.",
+    "basePrice": 99.99, "salePrice": null, "stock": 15, "sku": "AXM-BQDRP5-001",
+    "imageUrl": "https://picsum.photos/seed/darkrockpro5/800/600", "badge": null,
+    "specs": [
+      {"name": "Type", "value": "Air Cooler"}, {"name": "Radiator Size", "value": "N/A"},
+      {"name": "Fan Size", "value": "2x 135mm"}, {"name": "TDP Support", "value": "250W+"}
+    ], "variants": [], "tags": ["cooling", "air", "bequiet"]
+  },
+  {
+    "id": 56, "name": "Thermalright Peerless Assassin 120 SE ARGB", "slug": "pa120-se-argb",
+    "category": "Cooling", "categorySlug": "cooling",
+    "shortDescription": "Dual-tower 120mm air cooler. Unbeatable performance per dollar.",
+    "description": "The Peerless Assassin 120 SE ARGB is the go-to budget-king air cooler that rivals premium AIO liquid cooling.",
+    "basePrice": 39.99, "salePrice": null, "stock": 65, "sku": "AXM-TRPA120SE-001",
+    "imageUrl": "https://picsum.photos/seed/pa120/800/600", "badge": "VALUE",
+    "specs": [
+      {"name": "Type", "value": "Air Cooler"}, {"name": "Radiator Size", "value": "N/A"},
+      {"name": "Fan Size", "value": "2x 120mm"}, {"name": "TDP Support", "value": "250W+"}
+    ], "variants": [], "tags": ["cooling", "air", "thermalright"]
+  },
+  {
+    "id": 57, "name": "Corsair LL120 RGB Triple Fan Pack", "slug": "corsair-ll120-3pack",
+    "category": "Cooling", "categorySlug": "cooling",
+    "shortDescription": "3x 120mm case fans with dual-light loop RGB. Includes Lighting Node Core.",
+    "description": "Three LL120 RGB fans with 16 LEDs each create smooth color effects, ideal for windowed case builds.",
+    "basePrice": 79.99, "salePrice": null, "stock": 45, "sku": "AXM-CLL120X3-001",
+    "imageUrl": "https://picsum.photos/seed/ll120/800/600", "badge": null,
+    "specs": [
+      {"name": "Type", "value": "Case Fan"}, {"name": "Radiator Size", "value": "N/A"},
+      {"name": "Fan Size", "value": "3x 120mm"}, {"name": "TDP Support", "value": "N/A"}
+    ], "variants": [], "tags": ["cooling", "fan", "corsair", "rgb"]
+  },
+  {
+    "id": 58, "name": "Noctua NF-A14 industrialPPC 2000 PWM", "slug": "noctua-nfa14-ippc",
+    "category": "Cooling", "categorySlug": "cooling",
+    "shortDescription": "140mm industrial fan. 2000 RPM max, extraordinary static pressure.",
+    "description": "The NF-A14 iPPC 2000 is Noctua's heavy-duty 140mm fan for dense radiators and challenging airflow paths.",
+    "basePrice": 34.99, "salePrice": null, "stock": 40, "sku": "AXM-NOCTUNFA14-001",
+    "imageUrl": "https://picsum.photos/seed/nfa14/800/600", "badge": null,
+    "specs": [
+      {"name": "Type", "value": "Case Fan"}, {"name": "Radiator Size", "value": "N/A"},
+      {"name": "Fan Size", "value": "1x 140mm"}, {"name": "TDP Support", "value": "N/A"}
+    ], "variants": [], "tags": ["cooling", "fan", "noctua"]
+  },
+  {
+    "id": 59, "name": "Lian Li PC-O11 Dynamic EVO XL", "slug": "o11-dynamic-evo-xl",
+    "category": "Cases", "categorySlug": "cases",
+    "shortDescription": "Full-tower case. Supports 3x 360mm radiators and E-ATX boards.",
+    "description": "The O11 Dynamic EVO XL is Lian Li's biggest dual-chamber case, designed for extreme water-cooled builds.",
+    "basePrice": 229.99, "salePrice": null, "stock": 8, "sku": "AXM-LLO11EVOLXL-001",
+    "imageUrl": "https://picsum.photos/seed/o11xl/800/600", "badge": "FLAGSHIP",
+    "specs": [
+      {"name": "Form Factor", "value": "Full Tower"}, {"name": "Motherboard Support", "value": "E-ATX"},
+      {"name": "Side Panel", "value": "Tempered Glass"}, {"name": "Drive Bays", "value": "8x 2.5\"/3.5\""}
+    ], "variants": [], "tags": ["case", "lianli", "fullsize"]
+  },
+  {
+    "id": 60, "name": "Fractal Design Torrent Compact", "slug": "fractal-torrent-compact",
+    "category": "Cases", "categorySlug": "cases",
+    "shortDescription": "Mid-tower with 2x 180mm front intake fans for maximum airflow.",
+    "description": "The Torrent Compact uses Fractal's flagship airflow design with two massive 180mm fans in a shorter mid-tower footprint.",
+    "basePrice": 159.99, "salePrice": null, "stock": 15, "sku": "AXM-FDTORRENTC-001",
+    "imageUrl": "https://picsum.photos/seed/torrent/800/600", "badge": null,
+    "specs": [
+      {"name": "Form Factor", "value": "Mid Tower"}, {"name": "Motherboard Support", "value": "ATX"},
+      {"name": "Side Panel", "value": "Tempered Glass"}, {"name": "Drive Bays", "value": "2x 3.5\" + 4x 2.5\""}
+    ], "variants": [], "tags": ["case", "fractal", "airflow"]
+  },
+  {
+    "id": 61, "name": "NZXT H9 Elite White", "slug": "nzxt-h9-elite-white",
+    "category": "Cases", "categorySlug": "cases",
+    "shortDescription": "Panoramic dual-chamber mid-tower with 4x 120mm ARGB fans.",
+    "description": "The H9 Elite features a full glass wraparound design and dual-chamber layout for a clean, premium aesthetic.",
+    "basePrice": 199.99, "salePrice": null, "stock": 7, "sku": "AXM-NZXTH9EW-001",
+    "imageUrl": "https://picsum.photos/seed/h9elite/800/600", "badge": null,
+    "specs": [
+      {"name": "Form Factor", "value": "Mid Tower"}, {"name": "Motherboard Support", "value": "ATX"},
+      {"name": "Side Panel", "value": "360° Tempered Glass"}, {"name": "Drive Bays", "value": "2x 3.5\" + 4x 2.5\""}
+    ], "variants": [], "tags": ["case", "nzxt", "premium", "rgb"]
+  },
+  {
+    "id": 62, "name": "Lian Li O11 Air Mini ITX", "slug": "o11-air-mini-itx",
+    "category": "Cases", "categorySlug": "cases",
+    "shortDescription": "Compact ITX case with full-size GPU support and dual-chamber design.",
+    "description": "The O11 Air Mini shrinks Lian Li's dual-chamber concept into a compact ITX form factor without sacrificing cooling.",
+    "basePrice": 109.99, "salePrice": null, "stock": 20, "sku": "AXM-LLO11AMINITX-001",
+    "imageUrl": "https://picsum.photos/seed/o11minix/800/600", "badge": "COMPACT",
+    "specs": [
+      {"name": "Form Factor", "value": "Mini-ITX"}, {"name": "Motherboard Support", "value": "ITX"},
+      {"name": "Side Panel", "value": "Tempered Glass"}, {"name": "Drive Bays", "value": "3x 2.5\""}
+    ], "variants": [], "tags": ["case", "lianli", "itx", "compact"]
+  },
+  {
+    "id": 63, "name": "Cooler Master HAF 700 EVO ARGB", "slug": "haf-700-evo-argb",
+    "category": "Cases", "categorySlug": "cases",
+    "shortDescription": "Full-tower with 4x 200mm ARGB fans. Maximum airflow for extreme builds.",
+    "description": "The HAF 700 EVO is a massive full-tower featuring four 200mm ARGB fans and support for the largest components.",
+    "basePrice": 299.99, "salePrice": null, "stock": 5, "sku": "AXM-CMHAF700-001",
+    "imageUrl": "https://picsum.photos/seed/haf700/800/600", "badge": null,
+    "specs": [
+      {"name": "Form Factor", "value": "Full Tower"}, {"name": "Motherboard Support", "value": "E-ATX"},
+      {"name": "Side Panel", "value": "Tempered Glass"}, {"name": "Drive Bays", "value": "10x 2.5\"/3.5\""}
+    ], "variants": [], "tags": ["case", "coolermaster", "fullsize", "rgb"]
+  },
+  {
+    "id": 64, "name": "Fractal Design Pop Air RGB", "slug": "fractal-pop-air-rgb",
+    "category": "Cases", "categorySlug": "cases",
+    "shortDescription": "Budget mid-tower with 3x 120mm ARGB fans and great airflow.",
+    "description": "The Pop Air RGB balances affordability with performance by pairing a mesh front panel with three ARGB fans.",
+    "basePrice": 99.99, "salePrice": 89.99, "stock": 30, "sku": "AXM-FDPOPAIR-001",
+    "imageUrl": "https://picsum.photos/seed/popair/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "Form Factor", "value": "Mid Tower"}, {"name": "Motherboard Support", "value": "ATX"},
+      {"name": "Side Panel", "value": "Tempered Glass"}, {"name": "Drive Bays", "value": "2x 3.5\" + 2x 2.5\""}
+    ], "variants": [], "tags": ["case", "fractal", "budget"]
+  },
+  {
+    "id": 65, "name": "Corsair 5000D AIRFLOW", "slug": "corsair-5000d-airflow",
+    "category": "Cases", "categorySlug": "cases",
+    "shortDescription": "Mid-tower with mesh front and 2x 120mm fans. Corsair's airflow champion.",
+    "description": "The 5000D AIRFLOW uses a high-airflow mesh front panel and spacious interior for large-radiator and GPU builds.",
+    "basePrice": 164.99, "salePrice": null, "stock": 16, "sku": "AXM-C5000DAF-001",
+    "imageUrl": "https://picsum.photos/seed/5000d/800/600", "badge": null,
+    "specs": [
+      {"name": "Form Factor", "value": "Mid Tower"}, {"name": "Motherboard Support", "value": "ATX"},
+      {"name": "Side Panel", "value": "Tempered Glass"}, {"name": "Drive Bays", "value": "4x 3.5\" + 4x 2.5\""}
+    ], "variants": [], "tags": ["case", "corsair", "airflow"]
+  },
+  {
+    "id": 66, "name": "Dan Cases A4-H2O v2 Silver", "slug": "dan-a4-h2o-v2",
+    "category": "Cases", "categorySlug": "cases",
+    "shortDescription": "Ultra-compact SFF case with AIO liquid cooling support.",
+    "description": "The A4-H2O is a premium aluminum SFF case that fits a full-size GPU and a 240mm AIO in just 11L of volume.",
+    "basePrice": 219.99, "salePrice": null, "stock": 4, "sku": "AXM-DANA4V2-001",
+    "imageUrl": "https://picsum.photos/seed/dana4/800/600", "badge": "SFF",
+    "specs": [
+      {"name": "Form Factor", "value": "Mini-ITX"}, {"name": "Motherboard Support", "value": "ITX"},
+      {"name": "Side Panel", "value": "Aluminum"}, {"name": "Drive Bays", "value": "1x 2.5\""}
+    ], "variants": [], "tags": ["case", "dan", "itx", "sff", "premium"]
+  },
+  {
+    "id": 67, "name": "Sliger SM560 Type-C Edition", "slug": "sliger-sm560",
+    "category": "Cases", "categorySlug": "cases",
+    "shortDescription": "Premium aluminum SFF case. Supports 3-slot GPUs in 13.4L.",
+    "description": "The Sliger SM560 is a refined SFF aluminum case supporting full ATX GPUs and custom water-cooling loops.",
+    "basePrice": 199.99, "salePrice": null, "stock": 3, "sku": "AXM-SLIGSM560-001",
+    "imageUrl": "https://picsum.photos/seed/sm560/800/600", "badge": "SFF",
+    "specs": [
+      {"name": "Form Factor", "value": "Mini-ITX"}, {"name": "Motherboard Support", "value": "ITX"},
+      {"name": "Side Panel", "value": "Aluminum Panels"}, {"name": "Drive Bays", "value": "2x 2.5\""}
+    ], "variants": [], "tags": ["case", "sliger", "itx", "sff"]
+  },
+  {
+    "id": 68, "name": "Hyte Y70 Touch Black", "slug": "hyte-y70-touch",
+    "category": "Cases", "categorySlug": "cases",
+    "shortDescription": "Mid-tower with 3-side panoramic glass and 8\" touchscreen LCD.",
+    "description": "The Y70 Touch integrates an 8-inch LCD touchscreen on the front panel for real-time system monitoring.",
+    "basePrice": 299.99, "salePrice": null, "stock": 6, "sku": "AXM-HYTEY70T-001",
+    "imageUrl": "https://picsum.photos/seed/y70touch/800/600", "badge": "LCD",
+    "specs": [
+      {"name": "Form Factor", "value": "Mid Tower"}, {"name": "Motherboard Support", "value": "ATX"},
+      {"name": "Side Panel", "value": "360° Tempered Glass"}, {"name": "Drive Bays", "value": "3x 2.5\""}
+    ], "variants": [], "tags": ["case", "hyte", "lcd", "premium"]
+  },
+  {
+    "id": 69, "name": "Wooting 60HE+ Hall Effect Keyboard", "slug": "wooting-60he-plus",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "60% magnetic Hall Effect switches. Analog input, Rapid Trigger.",
+    "description": "The Wooting 60HE+ uses Lekker Hall Effect switches for the most precise Rapid Trigger activation in competitive gaming.",
+    "basePrice": 199.99, "salePrice": null, "stock": 12, "sku": "AXM-WOOT60HE-001",
+    "imageUrl": "https://picsum.photos/seed/wooting60/800/600", "badge": "HALL EFFECT",
+    "specs": [
+      {"name": "Type", "value": "Keyboard"}, {"name": "Switch", "value": "Lekker Hall Effect"},
+      {"name": "Layout", "value": "60%"}, {"name": "Interface", "value": "USB-C Wired"}
+    ], "variants": [], "tags": ["keyboard", "halleffect", "competitive", "wooting"]
+  },
+  {
+    "id": 70, "name": "Keychron Q6 Pro Wireless Keyboard", "slug": "keychron-q6-pro",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "TKL wireless mechanical keyboard. Gasket mount, QMK/VIA.",
+    "description": "The Q6 Pro combines a premium gasket-mounted aluminum chassis with Bluetooth 5.1 and full QMK/VIA programmability.",
+    "basePrice": 219.99, "salePrice": null, "stock": 18, "sku": "AXM-KCHRNQ6P-001",
+    "imageUrl": "https://picsum.photos/seed/q6pro/800/600", "badge": null,
+    "specs": [
+      {"name": "Type", "value": "Keyboard"}, {"name": "Switch", "value": "Keychron K Pro Brown"},
+      {"name": "Layout", "value": "TKL 87%"}, {"name": "Interface", "value": "Bluetooth + USB-C"}
+    ], "variants": [], "tags": ["keyboard", "wireless", "keychron", "mechanical"]
+  },
+  {
+    "id": 71, "name": "ASUS ROG Azoth Extreme Wireless", "slug": "rog-azoth-extreme",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "75% wireless keyboard with OLED display and ROG NX switches.",
+    "description": "The ROG Azoth Extreme is a premium 75% wireless keyboard with an OLED display, per-key RGB and tri-mode connectivity.",
+    "basePrice": 249.99, "salePrice": null, "stock": 9, "sku": "AXM-ROGAZOTHE-001",
+    "imageUrl": "https://picsum.photos/seed/azothext/800/600", "badge": "PREMIUM",
+    "specs": [
+      {"name": "Type", "value": "Keyboard"}, {"name": "Switch", "value": "ROG NX Snow"},
+      {"name": "Layout", "value": "75%"}, {"name": "Interface", "value": "2.4GHz + Bluetooth + USB"}
+    ], "variants": [], "tags": ["keyboard", "wireless", "rog", "premium"]
+  },
+  {
+    "id": 72, "name": "Logitech G PRO X Superlight 2 DEXT", "slug": "gpro-superlight-2-dext",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "8K Hz polling. 95g ultra-light gaming mouse with HERO 2 sensor.",
+    "description": "The Superlight 2 DEXT adds 8K Hz polling and an ergonomic right-handed shape to the legendary Superlight formula.",
+    "basePrice": 159.99, "salePrice": null, "stock": 22, "sku": "AXM-LGSL2DEXT-001",
+    "imageUrl": "https://picsum.photos/seed/sl2dext/800/600", "badge": "8K HZ",
+    "specs": [
+      {"name": "Type", "value": "Mouse"}, {"name": "Sensor", "value": "HERO 2 (32,000 DPI)"},
+      {"name": "Polling Rate", "value": "8000Hz"}, {"name": "Interface", "value": "2.4GHz Wireless"}
+    ], "variants": [], "tags": ["mouse", "wireless", "logitech", "8khz"]
+  },
+  {
+    "id": 73, "name": "Razer Viper V3 Pro 8K", "slug": "viper-v3-pro-8k",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "Razer's flagship wireless mouse. 8K Hz HyperPolling, 82g.",
+    "description": "The Viper V3 Pro 8K uses HyperPolling at 8000Hz and a Focus Pro 30K sensor for competitive-grade precision.",
+    "basePrice": 149.99, "salePrice": null, "stock": 28, "sku": "AXM-RVVP38K-001",
+    "imageUrl": "https://picsum.photos/seed/viperpro/800/600", "badge": "8K HZ",
+    "specs": [
+      {"name": "Type", "value": "Mouse"}, {"name": "Sensor", "value": "Focus Pro (30,000 DPI)"},
+      {"name": "Polling Rate", "value": "8000Hz"}, {"name": "Interface", "value": "HyperSpeed Wireless"}
+    ], "variants": [], "tags": ["mouse", "wireless", "razer", "8khz"]
+  },
+  {
+    "id": 74, "name": "Pulsar X2V2 Wireless Gaming Mouse", "slug": "pulsar-x2v2",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "51g ultralight symmetrical gaming mouse. PAW3395 sensor.",
+    "description": "The X2V2 is Pulsar's next-generation ultralight at just 51g with a high-performance PAW3395 optical sensor.",
+    "basePrice": 79.99, "salePrice": null, "stock": 35, "sku": "AXM-PULX2V2-001",
+    "imageUrl": "https://picsum.photos/seed/pulsarx2/800/600", "badge": "ULTRALIGHT",
+    "specs": [
+      {"name": "Type", "value": "Mouse"}, {"name": "Sensor", "value": "PAW3395 (26,000 DPI)"},
+      {"name": "Polling Rate", "value": "1000Hz"}, {"name": "Interface", "value": "2.4GHz Wireless"}
+    ], "variants": [], "tags": ["mouse", "wireless", "pulsar"]
+  },
+  {
+    "id": 75, "name": "ASUS ROG Swift Pro PG248QP", "slug": "rog-swift-pg248qp",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "24\" 1080p 540Hz IPS monitor. NVIDIA Reflex Latency Analyzer.",
+    "description": "The PG248QP reaches 540Hz native refresh rate and includes NVIDIA Reflex Latency Analyzer for competitive gaming.",
+    "basePrice": 699.99, "salePrice": null, "stock": 6, "sku": "AXM-ROGPG248QP-001",
+    "imageUrl": "https://picsum.photos/seed/pg248qp/800/600", "badge": "540Hz",
+    "specs": [
+      {"name": "Type", "value": "Monitor"}, {"name": "Panel", "value": "Fast IPS"},
+      {"name": "Resolution", "value": "1920x1080"}, {"name": "Refresh Rate", "value": "540Hz"}
+    ], "variants": [], "tags": ["monitor", "ips", "540hz", "esports"]
+  },
+  {
+    "id": 76, "name": "LG 27GR95QE-B OLED Gaming Monitor", "slug": "lg-27gr95qe",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "27\" 1440p OLED at 240Hz. Infinite contrast for immersive gaming.",
+    "description": "The 27GR95QE-B is LG's flagship QHD OLED gaming monitor delivering pixel-perfect blacks and 240Hz refresh.",
+    "basePrice": 799.99, "salePrice": 699.99, "stock": 5, "sku": "AXM-LG27GR95QE-001",
+    "imageUrl": "https://picsum.photos/seed/27oled/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "Type", "value": "Monitor"}, {"name": "Panel", "value": "OLED"},
+      {"name": "Resolution", "value": "2560x1440"}, {"name": "Refresh Rate", "value": "240Hz"}
+    ], "variants": [], "tags": ["monitor", "oled", "240hz", "qhd"]
+  },
+  {
+    "id": 77, "name": "Samsung Odyssey OLED G8 34\"", "slug": "odyssey-oled-g8-34",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "34\" QD-OLED ultrawide at 175Hz. HDR2000 brightness.",
+    "description": "The Odyssey G8 OLED delivers a stunning ultrawide QD-OLED experience with near-perfect color and quantum dot vibrancy.",
+    "basePrice": 1099.99, "salePrice": null, "stock": 4, "sku": "AXM-SAMOG8OLED34-001",
+    "imageUrl": "https://picsum.photos/seed/g8oled/800/600", "badge": "FLAGSHIP",
+    "specs": [
+      {"name": "Type", "value": "Monitor"}, {"name": "Panel", "value": "QD-OLED"},
+      {"name": "Resolution", "value": "3440x1440"}, {"name": "Refresh Rate", "value": "175Hz"}
+    ], "variants": [], "tags": ["monitor", "oled", "ultrawide", "samsung"]
+  },
+  {
+    "id": 78, "name": "Corsair K100 Air Wireless Keyboard", "slug": "k100-air-wireless",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "Compact TKL wireless keyboard. Cherry MX Ultra Low Profile switches.",
+    "description": "The K100 Air is Corsair's slimmest wireless keyboard with Cherry MX Ultra Low Profile switches and 200h battery.",
+    "basePrice": 229.99, "salePrice": null, "stock": 10, "sku": "AXM-CK100AIR-001",
+    "imageUrl": "https://picsum.photos/seed/k100air/800/600", "badge": null,
+    "specs": [
+      {"name": "Type", "value": "Keyboard"}, {"name": "Switch", "value": "Cherry MX Ultra Low Profile"},
+      {"name": "Layout", "value": "TKL 87%"}, {"name": "Interface", "value": "2.4GHz + Bluetooth + USB"}
+    ], "variants": [], "tags": ["keyboard", "wireless", "corsair", "slim"]
+  },
+  {
+    "id": 79, "name": "Endgame Gear OP1we Optical Mouse", "slug": "endgame-op1we",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "8K Hz wireless optical mouse. 55g, PixArt 3370 sensor.",
+    "description": "The OP1we offers 8K Hz wireless polling with a PAW3370 optical sensor in an ambidextrous 55g shell.",
+    "basePrice": 109.99, "salePrice": null, "stock": 20, "sku": "AXM-EGOP1WE-001",
+    "imageUrl": "https://picsum.photos/seed/op1we/800/600", "badge": "8K HZ",
+    "specs": [
+      {"name": "Type", "value": "Mouse"}, {"name": "Sensor", "value": "PAW3370 (19,000 DPI)"},
+      {"name": "Polling Rate", "value": "8000Hz"}, {"name": "Interface", "value": "2.4GHz Wireless"}
+    ], "variants": [], "tags": ["mouse", "wireless", "endgame", "8khz"]
+  },
+  {
+    "id": 80, "name": "Sony INZONE M9 II 4K Gaming Monitor", "slug": "inzone-m9-ii",
+    "category": "Peripherals", "categorySlug": "peripherals",
+    "shortDescription": "27\" 4K 144Hz IPS. Full Array Local Dimming for true HDR.",
+    "description": "The INZONE M9 II delivers 4K 144Hz gaming with Sony's professional display processing and 1000-zone FALD HDR.",
+    "basePrice": 699.99, "salePrice": 599.99, "stock": 8, "sku": "AXM-SONYINM9II-001",
+    "imageUrl": "https://picsum.photos/seed/inzonem9/800/600", "badge": "SALE",
+    "specs": [
+      {"name": "Type", "value": "Monitor"}, {"name": "Panel", "value": "IPS"},
+      {"name": "Resolution", "value": "3840x2160"}, {"name": "Refresh Rate", "value": "144Hz"}
+    ], "variants": [], "tags": ["monitor", "4k", "144hz", "hdr", "sony"]
+  },
+  {
+    "id": 81, "name": "Noctua NF-P12 Redux 1700 PWM Fan", "slug": "noctua-nfp12-redux",
+    "category": "Cooling", "categorySlug": "cooling",
+    "shortDescription": "120mm all-around fan with 1700 RPM max and stealth grey finish.",
+    "description": "The NF-P12 Redux is Noctua's reliable 120mm all-rounder in a stealth grey colorway without performance compromise.",
+    "basePrice": 19.99, "salePrice": null, "stock": 80, "sku": "AXM-NOCTUNFP12-001",
+    "imageUrl": "https://picsum.photos/seed/nfp12/800/600", "badge": null,
+    "specs": [
+      {"name": "Type", "value": "Case Fan"}, {"name": "Radiator Size", "value": "N/A"},
+      {"name": "Fan Size", "value": "1x 120mm"}, {"name": "TDP Support", "value": "N/A"}
+    ], "variants": [], "tags": ["cooling", "fan", "noctua"]
+  },
+  {
+    "id": 82, "name": "Fractal Design Define 7 XL Dark", "slug": "fractal-define-7-xl",
+    "category": "Cases", "categorySlug": "cases",
+    "shortDescription": "Flagship full-tower with exceptional noise dampening and 9 drive bays.",
+    "description": "The Define 7 XL is Fractal's quietest case with extensive sound dampening, 9 drive bays and custom XL footprint.",
+    "basePrice": 249.99, "salePrice": null, "stock": 6, "sku": "AXM-FDDEF7XL-001",
+    "imageUrl": "https://picsum.photos/seed/define7xl/800/600", "badge": null,
+    "specs": [
+      {"name": "Form Factor", "value": "Full Tower"}, {"name": "Motherboard Support", "value": "E-ATX"},
+      {"name": "Side Panel", "value": "Tempered Glass"}, {"name": "Drive Bays", "value": "9x HDD/SSD"}
+    ], "variants": [], "tags": ["case", "fractal", "silent", "fullsize"]
+  }
+]

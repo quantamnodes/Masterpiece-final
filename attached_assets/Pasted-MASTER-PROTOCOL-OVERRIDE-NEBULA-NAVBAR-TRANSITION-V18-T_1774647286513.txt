@@ -1,0 +1,56 @@
+MASTER PROTOCOL OVERRIDE: NEBULA_NAVBAR_TRANSITION_V18
+
+The navigation bar background logic is currently inconsistent. I require a high-fidelity 'Smart Transparency' system that adapts based on scroll position and the active page. Execute the following CSS and Logic modules strictly. No backend code is permitted.
+
+MODULE 1: THE DYNAMIC SCROLL OBSERVER
+
+State: Add a isScrolled React state (Boolean).
+
+Logic: Implement a window.scrollY listener.
+
+If window.scrollY > 50, set isScrolled to true.
+
+If window.scrollY <= 50, set isScrolled to false.
+
+MODULE 2: THE EXCLUSION RULE (Product Detail Override)
+
+The Rule: The Navbar must ALWAYS have a blurred/solid background on the Product Detail Page (the deep-dive view) to ensure technical specs remain readable.
+
+The Logic: Check the current route or the activeProduct state.
+
+IF on a Product Detail page: Ignore scroll position and force isScrolled to true.
+
+IF on any other page (Home, Catalog, Dashboard): Use the scroll-based logic from Module 1.
+
+MODULE 3: VISUAL ATTRIBUTES (The 'Axiom' Aesthetic)
+
+Initial State (!isScrolled): background-color: transparent; backdrop-filter: blur(0px); border-bottom: 1px solid transparent;
+
+Scrolled/Forced State (isScrolled): background-color: rgba(10, 10, 10, 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+Transition: Ensure a smooth transition: transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+10 SYSTEM IMPROVEMENTS (V18 SPICES):
+
+Header Shrink: When isScrolled is true, slightly reduce the vertical padding of the Navbar (e.g., from py-4 to py-2) to give more screen space to the products.
+
+Logo Glow: When the Navbar is transparent, the logo should have a soft neon outer glow. When scrolled, the glow should dim to save performance.
+
+Smart Breadcrumb Sync: The Breadcrumb bar (from V17) must also follow this transparency logic so the entire header feels like one unit.
+
+Adaptive Text Contrast: Ensure Nav text color transitions from a pure white (Transparent mode) to a slightly dimmed grey (Scroll mode) for better readability.
+
+Shadow Depth: Add a subtle box-shadow only when the Navbar is in its 'Scrolled' state.
+
+Progressive Blur: Instead of a snap, make the backdrop-filter increase its blur value gradually as the user scrolls the first 100px.
+
+Top-Level Indicator: Add a tiny, 1px high 'Progress Bar' at the very bottom of the Navbar that grows as the user scrolls down the page.
+
+Auto-Hide Feature: If the user scrolls down rapidly, hide the Navbar. If they scroll up even a little, instantly reveal it.
+
+Active Route Marker: The active menu item (e.g., 'HARDWARE') should have its underline color pulse slowly when the Navbar is transparent.
+
+Z-Index Hardening: Explicitly set the Navbar z-index to 9999 to ensure no product images or 'Recommended' cards ever overlap it.
+
+MISTAKE PREVENTION GUARDRAIL:
+Do NOT use a solid black background. Use the rgba(10, 10, 10, 0.8) with blur to maintain the 'Aero' tech vibe. Ensure the 'Product Detail' page detection is 100% accurate before applying. Execute now."

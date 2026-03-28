@@ -1,0 +1,62 @@
+MASTER PROTOCOL OVERRIDE: UX_EVOLUTION_AND_FEEDBACK_V12
+
+The current UI is functionally static and lacks depth. We are refactoring the Home and Catalog pages to improve visual flow and adding a 'Technical Deep-Dive' mode for each product. Maintain 100% 'Offline-First' architecture via localStorage.
+
+PHASE 1: GRID KINETICS & MOTION (The "Anti-Life" Fix)
+
+Staggered Entrance: Implement Framer Motion or CSS @keyframes. When products load, they must fade and slide up with a staggered delay (0.05s per card) so the grid 'assembles' itself visually.
+
+Hover State 2.0: On hover, the product image should slightly scale (1.05x), and the 'Price Trend' sparkline should glow with an outer neon pulse.
+
+PHASE 2: PRODUCT DEEP-DIVE (The Missing Detail View)
+
+The 'Technical Data Sheet' Overlay: Clicking a product card must NOT just stand there. It must open a full-screen, high-tech Overlay/Modal.
+
+Data Mapping: This modal must display:
+
+A high-resolution 4K image gallery (simulated).
+
+A 'Full System Specs' table parsed from the specs string.
+
+A 'Compatibility Check' badge (e.g., 'OPTIMIZED FOR PCI-E 5.0').
+
+A prominent 'ADD TO MANIFEST' (Cart) button.
+
+PHASE 3: THE 'FEEDBACK LOOP' (Local Review System)
+
+Persistence: Create localStorage.getItem('axiom_reviews').
+
+The UI: Inside the Product Detail Overlay, add a 'USER TRANSMISSIONS' (Review) section.
+
+The Logic: Allow any user to type a name, rating, and comment. Save this to the local array linked by productId.
+
+Pagination (The 10-Review Break): Only display 10 reviews at a time. Implement a 'LOAD NEXT TRANSMISSIONS' button to fetch the next 10 from the local array.
+
+PHASE 4: HIERARCHY REFACTOR
+
+'Recommended for You' Relocation: Move this section from the top of the page to the Bottom, just above the Footer. Shrink the card size by 20% and use a horizontal scroll (Carousal) instead of a grid to make it feel like a subtle 'extra' rather than the main focus.
+
+10 INTELLIGENT DIRECTIVES (V12 SPICES):
+
+Scanline Overlay: Add a subtle, low-opacity CSS animated 'scanline' effect over the product images in Detail View to fit the operator vibe.
+
+Review Ratings Analytics: Dynamically calculate the 'Average Rating' based on the local reviews and display it as a 5-star neon bar on the main card.
+
+Smart Sorting: Add 'Most Reviewed' as a sorting option in the Catalog.
+
+Review Verification Badge: If a reviewer's name matches a name in axiom_users, add a 'VERIFIED OPERATOR' badge to their comment.
+
+Technical Blueprints: In the detail view, add a background SVG watermark of a circuit board that only appears behind the specs table.
+
+Stock Countdown: If stock < 10, change the stock text to a pulsing 'CRITICAL: [X] UNITS REMAINING'.
+
+Share Transmission: Add a 'COPY DATA LINK' button that copies the product ID to the clipboard.
+
+Breadcrumb Navigation: Add 'Hardware > [Category] > [Product Name]' at the top of the detail view for professional navigation.
+
+Related Hardware: Below the product details, show 3 items from the SAME category as 'SIMILAR UPLINKS'.
+
+Review Sentiment: If a review is 5 stars, give its border a subtle green glow; if 1 star, a red glow.
+
+MISTAKE PREVENTION GUARDRAIL:
+Do NOT use external databases for reviews. Everything must be saved to localStorage. Ensure the Detail View is easily closable via an 'ESC' key listener or a 'CLOSE' button. Execute this UI overhaul now.

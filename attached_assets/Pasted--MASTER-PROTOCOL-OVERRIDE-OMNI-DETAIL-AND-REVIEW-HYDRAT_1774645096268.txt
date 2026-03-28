@@ -1,0 +1,64 @@
+"MASTER PROTOCOL OVERRIDE: OMNI_DETAIL_AND_REVIEW_HYDRATION_V15
+
+The Product Detail Page and Review systems are currently 'ghost' states with no data. We are upgrading the 'Nexus Data Routing' engine to handle unified 'Deep-Data' payloads. Execute these 4 Modules strictly. DO NOT use Node.js.
+
+MODULE A: THE 'TRANSMISSION' SEED (Review Expansion)
+
+Action: Create a local reviews.json file. Procedurally generate 100+ simulated field reports (reviews).
+
+Aesthetic: Reviews must sound like military field reports or elite hardware enthusiasts (e.g., 'Unit performing at 104% efficiency under heavy load. Thermals stable.').
+
+Schema: { id, productId, operatorName, rating, transmission (comment), timestamp, verifiedStatus: boolean }.
+
+Save this to localStorage.getItem('axiom_local_reviews').
+
+MODULE B: THE 'INTELLIGENT NEXUS' SYNC (Smart API Mapping)
+
+The Upgrade: Update the 'NEXUS DATA ROUTING' logic in the Dashboard.
+
+Intelligence Directive: When a 'REMOTE UPLINK' API is active, the fetch utility must perform a 'Deep Search' on the incoming JSON:
+
+Scenario 1 (Nested): If reviews are inside the product object (product.reviews), automatically map them.
+
+Scenario 2 (Root): If reviews are in a separate root array (data.reviews), map them.
+
+Scenario 3 (Missing): If the API provides products but NO reviews, automatically fall back to the axiom_local_reviews in localStorage for that specific Product ID.
+
+This ensures the site NEVER shows an empty review section, even if the client's API is incomplete.
+
+MODULE C: THE PRODUCT DETAIL RECONSTRUCTION
+
+The Detail View: When a product is clicked, open a full-screen 'Operator Deep-Dive' modal.
+
+Hydration: Populate it with:
+
+Technical Data Sheet: A clean grid of every spec found in the specs string.
+
+Transmission Feed: The reviews section. Implement the 10-review break (Pagination). Show 10, then a '[+] FETCH MORE TRANSMISSIONS' button.
+
+Sentiment Analysis Glow: If the average rating is 4.5+, give the product title a subtle Cyan glow. If it's below 3.0, a Red warning glow.
+
+MODULE D: 10 'ELITE OPERATOR' SPICES (V15 INTELLIGENCE)
+
+Encrypted Commenting: When a user submits a review, show a 1s 'ENCRYPTING PAYLOAD...' progress bar before it appears in the list.
+
+Verified Operator Badge: Any review where verifiedStatus is true gets a pulsing 'LEGACY OPERATOR' icon.
+
+Hardware Pulse: In the detail view, show a 'Live Heartbeat' line that pulses faster based on the product's price.
+
+Review Sorting: Allow users to sort reviews by 'Newest First' or 'Highest Rating'.
+
+Image Zoom: Hovering over the main product image in the detail view must trigger a 'Lens' effect to see textures.
+
+Spec Comparison Shortcut: In the detail view, add a 'COMPARE VS OTHERS' button that adds the item to the comparison tray we built in V7.
+
+Dynamic Favicon: The browser favicon should change to a 'Warning' icon if the user is looking at an 'Out of Stock' product detail page.
+
+Breadcrumb Links: Add clickable 'Hardware > [Category] > [Product]' navigation at the top of the detail view.
+
+Social Share: A button to copy a 'Secure Link' to the clipboard.
+
+Admin Moderation: On the Dashboard, add a 'TRANSMISSION MODERATOR' tab where the admin can see all localStorage reviews and 'Purge' (delete) them.
+
+MISTAKE PREVENTION GUARDRAIL:
+Do NOT use external databases. Ensure 100% of this runs through the 'Nexus' routing logic. Execute the Detail/Review Singularity now.
